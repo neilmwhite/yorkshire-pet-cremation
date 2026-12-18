@@ -5,14 +5,14 @@
     "title": "Pet cremation resources and guides",
     "nav_label": "Resources",
     "meta_description": "Plain-English guides for Yorkshire pet owners: what to do when a pet dies at home, vet-arranged versus direct cremation costs, low-cost help, how to be sure the ashes are your pet's, and burial and scattering rules.",
-    "intro": "Losing a pet is hard, and there are often practical decisions to make quickly. These guides answer the questions Yorkshire pet owners ask most often, using UK guidance and the details of the crematoria listed in this directory. Start with the guide that fits your situation, or browse the full list of [Yorkshire pet cremation providers](/#providers)."
+    "intro": "Losing a pet is a deeply sad time, and there are often practical decisions to make sooner than you might wish. These guides answer the questions Yorkshire pet owners ask most often, using UK guidance and the details of the crematoria listed in this directory. Start with the guide that fits your situation, or browse the full list of [Yorkshire pet cremation providers](/#providers)."
   },
   "pages": [
     {
       "slug": "what-to-do-when-your-pet-dies-at-home",
       "title": "What to do when your pet dies at home",
       "meta_description": "A calm, practical UK guide to what to do if your pet dies at home overnight or at the weekend: confirming they have passed, keeping them cool, who to call, and arranging collection or drop-off in Yorkshire.",
-      "summary": "The urgent, overnight or weekend guide: confirming your pet has passed, keeping them cool and comfortable, and who to call next.",
+      "summary": "A calm guide for evenings, overnight or weekends: confirming your pet has passed, keeping them cool and comfortable, and who to call next.",
       "schema": "Article",
       "lead": "If your pet has died at home, especially in the evening, overnight or at the weekend, it is normal to feel shocked and unsure what to do first. There is usually no need to rush. Take a few minutes with your pet, then work through the steps below when you feel ready.",
       "sections": [
@@ -29,9 +29,9 @@
             "If collection or drop-off will not happen straight away, a few simple steps help keep your pet comfortable and slow natural changes:"
           ],
           "list": [
-            "Gently lay your pet in a natural, sleeping position, with their legs tucked in and eyes closed if you can. The body can stiffen within a few hours, so it is easier to do this soon after they pass.",
+            "Gently lay your pet in a natural, sleeping position, with their legs tucked in and eyes closed if you can. Your pet may become stiff within a few hours, so it is easier to do this soon after they pass.",
             "Wrap them loosely in a blanket, towel or sheet.",
-            "Place them on a waterproof pad, bin bag or tray, as fluids may be released.",
+            "Place them on a waterproof pad, bin bag or tray, as some fluid may be released.",
             "Move them somewhere cool and well ventilated, away from radiators and direct sun, and out of reach of other pets.",
             "In warm weather, a cool tiled floor, garage or outbuilding can help."
           ]
@@ -39,7 +39,7 @@
         {
           "heading": "3. How long can a pet stay at home before collection?",
           "paragraphs": [
-            "Many families keep their pet at home overnight, and sometimes over a weekend, before a vet or crematorium collects them or they are taken in. Kept cool and wrapped, this is usually manageable, but a warm room speeds up changes, so choose the coolest suitable place you have.",
+            "Many families keep their pet at home overnight, and sometimes over a weekend, before a vet or crematorium collects them or they are taken in. Kept cool and wrapped, this is usually manageable, but a warm room speeds up natural changes, so choose the coolest suitable place you have.",
             "If your pet will need to stay at home longer than you expected, or it is very warm, phone the crematorium or your vet and ask what they recommend. Some crematoria can advise on keeping your pet, and some have a chapel of rest or goodbye space."
           ]
         },
@@ -48,7 +48,7 @@
           "paragraphs": [
             "You have two main options, and you do not have to decide everything at once.",
             "**Call your vet or their out-of-hours service.** This is the right first call if you are unsure your pet has died, or if you would like the practice to look after the arrangements. Your vet can usually hold your pet until a crematorium collects them, or until you collect them yourself.",
-            "**Call a pet crematorium directly.** You are not required to go through your vet. You can phone a Yorkshire pet crematorium yourself to arrange home collection or to ask when you can bring your pet in. Many independent crematoria collect from home, which can help if you cannot or do not want to drive.",
+            "**Call a pet crematorium directly.** You do not have to go through your vet. You can phone a Yorkshire pet crematorium yourself to arrange home collection or to ask when you can bring your pet in. Many independent crematoria collect from home, which can help if you cannot or do not want to drive.",
             "Some Yorkshire providers in this directory list home collection or out-of-hours availability:"
           ],
           "list": [
@@ -69,7 +69,7 @@
           "paragraphs": [
             "When you speak to a crematorium, you will usually be asked your pet's type and approximate weight, your postcode, whether you would like individual cremation (ashes returned) or communal cremation (no ashes returned), and whether you want collection or will bring your pet in.",
             "Across Yorkshire providers, ashes are usually ready within 1 to 5 working days. Some crematoria, such as Cannon Hall, Roseberry, CPC Sheffield and All Pets at Peace, can arrange same-day or attended cremations by appointment.",
-            "If cost is a worry, read [low-cost help when you can't afford pet cremation](/resources/low-cost-help-pet-cremation/). To compare prices, see [typical pet cremation costs in Yorkshire](/#pricing)."
+            "If cost is a worry, read [low-cost help when pet cremation feels hard to afford](/resources/low-cost-help-pet-cremation/). To compare prices, see [typical pet cremation costs in Yorkshire](/#pricing)."
           ]
         },
         {
@@ -112,7 +112,7 @@
         {
           "heading": "Why vet-arranged cremation can cost more",
           "paragraphs": [
-            "Many veterinary practices do not cremate pets themselves. They pass the pet to a crematorium they work with, and the price you are quoted at the practice can include the practice's own costs for handling, storage, paperwork and transport, on top of the crematorium's fee.",
+            "Many veterinary practices do not cremate pets themselves. They pass your pet on to a crematorium they work with, and the price you are quoted at the practice can include the practice's own costs for caring for your pet, storage, paperwork and transport, on top of the crematorium's fee.",
             "This does not mean a vet-arranged price is unfair, but it does mean it is worth asking for the cremation cost separately and comparing it with prices published directly by crematoria. Some practices will show you their cremation price list if you ask."
           ]
         },
@@ -245,7 +245,7 @@
     },
     {
       "slug": "low-cost-help-pet-cremation",
-      "title": "Low-cost help when you can't afford pet cremation",
+      "title": "Low-cost help when pet cremation feels hard to afford",
       "meta_description": "Practical, compassionate UK options when pet cremation costs feel too much: the lowest published Yorkshire prices, communal cremation, lawful home burial, pet insurance and honest advice about charity support.",
       "summary": "Compassionate, practical options when cost is a worry, including the lowest published Yorkshire prices, communal cremation and home burial.",
       "schema": "Article",
@@ -311,7 +311,7 @@
       "faqs": [
         {
           "q": "How does individual pet cremation work?",
-          "a": "In a true individual cremation, your pet is placed in the cremation chamber alone, so the ashes returned to you belong solely to your companion. Your pet is logged on arrival with an identification tag or tracking record, and afterwards the remains are cooled, processed into ashes and placed in a scatter tube, pouch or urn."
+          "a": "In a true individual cremation, your pet is placed in the cremation chamber alone, so the ashes returned to you belong solely to your companion. Your pet is logged on arrival with an identification tag or tracking record, and afterwards your pet's ashes are left to cool and gently prepared, then placed in a scatter tube, pouch or urn."
         },
         {
           "q": "What is the difference between individual, communal and partitioned cremation?",
@@ -353,7 +353,7 @@
       "meta_description": "Plain-English UK guidance on burying a pet when you rent or live in a council or housing association home, garden burial rules if you own your home, and where pet ashes can be scattered.",
       "summary": "UK rules on home burial when you rent or live in council housing, and the more flexible options for scattering pet ashes.",
       "schema": "FAQPage",
-      "lead": "If you would like your pet to rest somewhere close to home, the rules depend on whether you want to bury your pet or scatter their ashes, and on who owns the land. Burial is quite restricted; scattering ashes is much more flexible.",
+      "lead": "If you would like your pet to rest somewhere close to home, the rules depend on whether you want to bury your pet or scatter their ashes, and on who owns the land. Burial can be more restricted, while scattering ashes is often more flexible.",
       "faqs": [
         {
           "q": "Can I bury my pet in the garden if I own my home?",
@@ -369,7 +369,7 @@
         },
         {
           "q": "How deep should a garden burial be, and where should I avoid?",
-          "a": "Bury your pet deep enough that wildlife will not disturb the grave, commonly with at least 2 to 3 feet (60 to 90 cm) of soil above the body. Choose a spot away from watercourses, drains, wells and buried pipes or cables, and use a biodegradable wrapping such as cotton or cardboard rather than plastic. If your pet died of a notifiable or hazardous disease, ask your vet for advice first."
+          "a": "Bury your pet deep enough that wildlife will not disturb the grave, commonly with at least 2 to 3 feet (60 to 90 cm) of soil above your pet. Choose a spot away from watercourses, drains, wells and buried pipes or cables, and use a biodegradable wrapping such as cotton or cardboard rather than plastic. If your pet died of a notifiable or hazardous disease, ask your vet for advice first."
         },
         {
           "q": "Where can I scatter my pet's ashes?",
@@ -381,7 +381,7 @@
         },
         {
           "q": "Can I scatter ashes in a rented or council garden?",
-          "a": "Scattering a small amount of ashes in a garden is very different from burying a body, but because the garden belongs to your landlord, council or housing association, it is sensible to ask them first. You can also keep the ashes until you have a place of your own."
+          "a": "Scattering a small amount of ashes in a garden is very different from burying your pet, but because the garden belongs to your landlord, council or housing association, it is sensible to ask them first. You can also keep the ashes until you have a place of your own."
         },
         {
           "q": "What if I would rather keep my pet's ashes?",
