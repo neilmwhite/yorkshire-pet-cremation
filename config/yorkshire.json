@@ -1,0 +1,260 @@
+{
+  "region_slug": "yorkshire",
+  "data_file": "data/yorkshire-providers.json",
+  "domain": "yorkshirepetcremation.co.uk",
+  "base_url": "https://yorkshirepetcremation.co.uk",
+  "directory_name": "Yorkshire Pet Cremation Directory",
+  "legal_footer": "Yorkshire Pet Cremation Directory is a trading name of Expert Media",
+  "business_address": "Suite 911, 80A Ruskin Avenue, Welling DA16 3QQ",
+  "contact_email": "hello@yorkshirepetcremation.co.uk",
+  "last_updated": "18 December 2026",
+  "areas": [
+    "North Yorkshire",
+    "East Yorkshire",
+    "South Yorkshire",
+    "West Yorkshire"
+  ],
+  "meta_description": "A calm, independent directory of pet cremation providers across North, East, South and West Yorkshire, with services, contact details and public prices where available.",
+  "hero_title": "Pet cremation in Yorkshire",
+  "hero_text": "Losing a pet is hard. This directory brings together pet cremation providers across Yorkshire in one place, so you can compare services, find contact details and make the arrangements that feel right for you and your companion.",
+  "email_capture": {
+    "heading": "Gentle updates and helpful guides",
+    "text": "If it would help, we can email you an occasional note from the Yorkshire Pet Cremation Directory, such as new providers added in your area and simple guides on pet cremation options and costs. We won't pass your email to the providers listed.",
+    "field_label": "Email address",
+    "consent": "Yes, please email me occasional updates from the Yorkshire Pet Cremation Directory. I understand I can unsubscribe at any time.",
+    "button": "Sign me up"
+  },
+  "trust_strip": [
+    "20 verified Yorkshire providers",
+    "Direct contact — no referral fees",
+    "Published prices checked across 9 providers"
+  ],
+  "pricing_guide": {
+    "heading": "Typical pet cremation costs in Yorkshire",
+    "intro": "Prices below are orientation ranges compiled from 9 Yorkshire providers that publish their current individual cremation fees online (council and private crematoria checked 18 December 2026). They are not guaranteed quotes — final costs depend on your pet's weight, collection mileage, out-of-hours visits, and whether you choose a scatter tube or a wooden urn.",
+    "tiers": [
+      {
+        "title": "Small pets",
+        "subtitle": "Hamsters, guinea pigs, birds & rabbits",
+        "range": "£50 – £175",
+        "image": "small-pet.webp",
+        "detail": "Council crematoria typically sit around £65–£84 (Hull £65, Barnsley £82, Harrogate £84). Private providers range from £50 (Pet-Crem Ltd) up to £140–£175 (Wharfedale, CPC Sheffield), with rabbits sometimes priced slightly above tiny companions."
+      },
+      {
+        "title": "Cats",
+        "subtitle": "Individual cremation with ashes returned",
+        "range": "£100 – £210",
+        "image": "cat-portrait.webp",
+        "detail": "Council crematoria publish £100–£132 (Hull £100, Harrogate £103, Barnsley £132). Independent Yorkshire crematoria typically charge £150–£210 (Yorkshire Pet Crematorium £150, Infinity from £155, Pet-Crem Ltd £160, Halsham £165, Wharfedale and CPC Sheffield £210)."
+      },
+      {
+        "title": "Dogs",
+        "subtitle": "Individual cremation, tiered by weight",
+        "range": "£125 – £370",
+        "image": "dog-portrait.webp",
+        "detail": "Small dogs (up to ~10kg): £125–£245. Medium dogs (~10–25kg): £145–£274. Large & extra-large dogs (25kg–70kg+): £175–£370. Most providers include a scatter tube or biodegradable box as standard, with optional caskets or urns extra."
+      }
+    ],
+    "communal_note": "Communal (non-return) cremation, where offered, costs less — published Yorkshire rates sit between £40 and £140 depending on pet size (for example CPC Sheffield £40–£85 and Pet-Crem Ltd £80–£140). No ashes are returned with a communal cremation.",
+    "sources_note": "Verified published cat & dog price sources: Harrogate Pet Crematorium (North Yorkshire Council), Infinity Pet Crematorium, Hull Pet Cremations (Hull City Council), Halsham Pet Crematorium, CPC Sheffield (CPC Cares), Pet-Crem Ltd, Cannon Hall Pet Crematorium (Barnsley Council), Yorkshire Pet Crematorium, and Wharfedale Pet Cremations."
+  },
+  "service_types": {
+    "heading": "Pet cremation options explained",
+    "intro": "Understanding the main options helps you ask the right questions when you call a crematorium or speak with your vet.",
+    "items": [
+      {
+        "title": "Individual cremation",
+        "text": "Your pet is cremated alone in the chamber so that the ashes returned to you belong solely to your companion. Most independent and council crematoria in Yorkshire focus exclusively on individual cremations."
+      },
+      {
+        "title": "Communal cremation",
+        "text": "Your pet is cremated alongside other pets and ashes are not returned individually. Some larger providers scatter or inter communal ashes in a garden of remembrance. Always confirm whether you want ashes back before booking."
+      },
+      {
+        "title": "Home or vet collection",
+        "text": "Many Yorkshire crematoria collect directly from your home or veterinary practice and return your pet's ashes afterwards. Some include local collection in their fee; others charge by mileage or for evening and weekend call-outs."
+      },
+      {
+        "title": "Farewell rooms & direct drop-off",
+        "text": "Several crematoria let you bring your pet directly by appointment and spend private time in a quiet farewell room or chapel of rest. A few also offer attended or same-day cremations where you can wait and take ashes home."
+      },
+      {
+        "title": "Council vs private crematoria",
+        "text": "Yorkshire has three council-run pet crematoria (Harrogate, Hull, and Cannon Hall in Barnsley) alongside family-run private crematoria. Council sites often have lower published fees and appointment-only drop-off; private sites more often offer home collection, out-of-hours support, and keepsakes."
+      },
+      {
+        "title": "Equine & larger animals",
+        "text": "Standard pet chambers have weight limits (often 50kg–70kg). For horses, ponies, and larger animals, dedicated equine crematoria in Yorkshire—such as Yorkshire Equine & Pet Crematorium near Huddersfield—handle collection and individual or communal cremation.",
+        "image": "horse-equine.webp"
+      }
+    ]
+  },
+  "memorials": {
+    "heading": "Memorials, urns & keepsakes",
+    "image": "garden-memorial.webp",
+    "intro": "Most Yorkshire crematoria return your pet's ashes in a simple scatter tube, bamboo pouch, or biodegradable box as part of the standard fee. You never have to buy an urn on the day — many families take their time choosing a permanent casket, garden marker, or keepsake once the initial shock has passed.",
+    "body": "If you prefer to browse memorial options quietly from home before deciding, you can compare caskets and keepsakes alongside those offered by your crematorium:",
+    "links": [
+      {
+        "label": "Personalised handmade solid wooden cremation urn for dogs and cats on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/Personalized-Cremation-Urns-Dog-Ashes/dp/B0F3X9456D?dib=eyJ2IjoiMSJ9.CKn_fTm0e3xaCRgZYSmaRUoBzldrTSzz49KX4g84vhbzLKTOSV2V2XdXME-ANKHiXzsRFvP5mQF6Yud4-h8gfQk7gp6oqOZa2-Fo1JRrzOAZang1aGgaK5G00nrKHUQ-Hbk-E2ewONnOEO7zFe3UvT97yiRnbLH7t9tGXc8J8GCWzL0y48cqVnwk1lVocf2ZoC1VlGg_i4wfgwtcRPz04zT8kPfyoSfPB59z3qfN4tbwOy-SKnlHWhen2rVJkAQ6aoyGj_jPeQqQfdxgn6MtZYYFCBlSGxBg89QWuezENxM.I-TNBoCLkelj76dcUVHwVrntmIPzS0Wiz6cZLbi9mmk&dib_tag=se&keywords=wooden%2Burn%2Bfor%2Bdogs%2Bashes&qid=1797599935&sr=8-4-spons&aref=tr9ALpVaKe&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&linkCode=ll2&tag=thdado00-21&linkId=966b354a1089bb8ef52d994b8003472f&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Pearhead Pet Ceramic Forever in Our Hearts Urn (dog or cat) on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/dp/B07S6X55JS?th=1&linkCode=ll2&tag=thdado00-21&linkId=8f9b84b57c77c034b701e5e0c4afcf0c&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Personalised wooden photo box urn (Bemaystar custom photo box) on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/dp/B0C9FYHFQ5?th=1&linkCode=ll2&tag=thdado00-21&linkId=0af10fb750277d072449456042aba073&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Keepsake and scattering tube (Tree of Life small bamboo tube) on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/dp/B0DPF9L4WN?th=1&linkCode=ll2&tag=thdado00-21&linkId=b6d529e9aa4ba80a5d05782b8b836109&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Handmade acacia wood Tree of Life urn box (Samhita) on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/dp/B0CCJRP23B?&linkCode=ll2&tag=thdado00-21&linkId=675f1e89a7ec4454a7ec128778589e0e&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Personalised engraved slate garden memorial stone (ukgiftstoreonline) on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/dp/B07YK58NHM?&linkCode=ll2&tag=thdado00-21&linkId=476792f7aacc7b7f572c42b01073fe21&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Custom photo engraved pet ashes memorial necklace on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk/dp/B0FY37XV5V?&linkCode=ll2&tag=thdado00-21&linkId=2471bf84b8b9677839c558eb2cc0509f&gaOptInStatus=true&ref_=as_li_ss_tl"
+      },
+      {
+        "label": "Browse pet urns, keepsakes and garden memorials on Amazon.co.uk",
+        "url": "https://www.amazon.co.uk?&linkCode=ll2&tag=thdado00-21&linkId=803592c4ce70f8dcbcf5d850afc0ac71&ref_=as_li_ss_tl"
+      }
+    ],
+    "disclosure": "As an Amazon Associate, Expert Media may earn a small commission from qualifying purchases made through clearly marked affiliate links, at no extra cost to you.",
+    "guide_link_label": "See our guide to the most popular pet urns and memorials"
+  },
+  "booking_checklist": {
+    "heading": "What to ask before booking a pet cremation",
+    "intro": "A brief five-point checklist to keep handy when you phone a crematorium or speak with your vet:",
+    "items": [
+      "Is the cremation strictly individual? Ask whether your pet is cremated alone in the chamber (not partitioned) and how they track identification from arrival to ashes return.",
+      "What is included in the quoted price? Check whether VAT, a scatter tube or box, and a cremation certificate are included, or whether urns and keepsakes cost extra.",
+      "Are there collection or out-of-hours fees? Ask if home or vet collection is included in your postcode, or charged per mile, and whether evening, Sunday, or bank-holiday appointments carry a surcharge.",
+      "How long until ashes are ready? Turnaround ranges from same-day (often by appointment or for an extra fee) to 2–5 working days. Ask whether you collect them or they return them to your home or vet.",
+      "Can you visit or say goodbye? If a quiet farewell room matters to you, check whether you can bring your pet directly and take time before the cremation begins."
+    ]
+  },
+  "towns_covered": {
+    "heading": "Yorkshire towns & areas covered",
+    "intro": "Our 20 listed crematoria are based across all four ridings and serve families and veterinary practices throughout Yorkshire:",
+    "areas": [
+      {
+        "name": "North Yorkshire",
+        "towns": "Harrogate, York, Church Fenton, Thornton-le-Dale, Pickering, Scarborough, Selby, Stokesley, Ripon and Teesside borders"
+      },
+      {
+        "name": "East Yorkshire",
+        "towns": "Hull, Cottingham, Halsham, Hedon, Withernsea, Brandesburton, Beverley, Bridlington and the East Riding"
+      },
+      {
+        "name": "South Yorkshire",
+        "towns": "Sheffield, Barnsley, Cawthorne, Doncaster, Epworth, Adwick-le-Street, Rotherham, Maltby and Bramley"
+      },
+      {
+        "name": "West Yorkshire",
+        "towns": "Leeds, Farnley, Bradford, Thornton, Otley, Ilkley, Wetherby, Halifax, Sowerby Bridge, Wakefield, Nostell, Huddersfield and Shelley"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What happens during an individual pet cremation?",
+      "a": "Your pet is carefully logged on arrival with an identification tag or tracking record so they remain identifiable throughout. In a true individual cremation, your pet is placed in the cremation chamber alone. Depending on your pet's size, the cremation itself typically takes between one and three hours (longer for giant breeds). Afterwards, the remains are cooled, gently processed into fine ashes, and placed in your chosen scatter tube, pouch, or urn along with a cremation certificate."
+    },
+    {
+      "q": "How long does it take to get my pet's ashes back?",
+      "a": "Across Yorkshire providers, ashes are usually ready within 1 to 5 working days (for example, Hull City Council advises within 5 working days, while several family-run crematoria return ashes within 24 to 48 hours). Some Yorkshire crematoria—such as Cannon Hall, Roseberry, CPC Sheffield, and All Pets at Peace—can also arrange same-day or attended cremations by appointment, sometimes for an additional fee (typically around £50–£75 where published)."
+    },
+    {
+      "q": "What is the difference between individual and communal pet cremation?",
+      "a": "With an individual cremation, your pet is cremated alone and their ashes are returned to you. With a communal (sometimes called non-return) cremation, your pet is cremated together with other pets, so individual ashes cannot be separated or returned. Most smaller Yorkshire crematoria only perform individual cremations; larger national operators such as CPC Sheffield and a few local services offer both options."
+    },
+    {
+      "q": "Can I take my pet directly to a Yorkshire crematorium, or do I have to go through my vet?",
+      "a": "You do not have to use your vet's default cremation service. You are free to contact any Yorkshire pet crematorium directly—either to arrange a direct drop-off by appointment (often with access to a quiet farewell room) or to ask them to collect your pet from your home or directly from your veterinary practice. Arranging directly also lets you compare published prices and turnaround times clearly."
+    },
+    {
+      "q": "How do I choose a trustworthy pet crematorium in Yorkshire?",
+      "a": "Look for clear, upfront answers on whether cremations are genuinely individual, transparent pricing, and a willingness to explain their tracking process or let you visit by appointment. You can also check whether a provider belongs to the Association of Private Pet Cemeteries and Crematoria (APPCC)—which has an independent inspection code of practice (All Pets at Peace near Doncaster is a verified APPCC member in our directory)—or consider a council-run pet crematorium in Harrogate, Hull, or Barnsley."
+    },
+    {
+      "q": "Is it legal to bury your dog in your garden in the UK?",
+      "a": "Yes. Under Environment Agency guidance for England (and equivalent UK rules), you do not need permission to bury a domestic pet such as a dog or cat on your own land, including your back garden, provided you own the property (or have your landlord's written permission if renting). Good practice is to bury your pet deep enough to prevent disturbance by wildlife—commonly at least 2 to 3 feet (60–90 cm) of soil above the body—away from watercourses, drains, wells, or buried utility pipes, and not where a pet died of a notifiable or hazardous disease. If you think you may move house in future, many families choose individual cremation instead so they can keep or scatter their dog's ashes."
+    },
+    {
+      "q": "Is it legal to bury a dog in a public place in the UK?",
+      "a": "No. Burying a dog or any other pet in a public park, woodland, beach, common, roadside verge, or council-owned land without the landowner's explicit permission is not allowed in the UK. Doing so can amount to trespass and unlawful waste disposal under environmental and local authority rules, and risks disturbing wildlife or polluting water. Lawful options if you cannot bury your pet in your own garden are individual or communal pet cremation through a licensed crematorium, or burial in a registered pet cemetery."
+    },
+    {
+      "q": "How long does it take for a dog to decompose in the ground?",
+      "a": "There is no single fixed timeframe, as decomposition depends heavily on the dog's size, soil type, drainage, temperature, burial depth, and whether the body is wrapped or placed in a coffin. Soft tissues generally break down over several weeks to several months in moist, active soil, while larger bones can take several years—and sometimes a decade or more—to break down fully. Wrapping a pet in plastic or using a sealed container slows decomposition significantly and is best avoided; biodegradable cotton or cardboard is usually recommended for garden burial. If the thought of disturbing a grave when moving house or gardening is a concern, individual cremation is a practical alternative."
+    }
+  ],
+  "memorials_page": {
+    "slug": "most-popular-pet-urns",
+    "nav_label": "Pet Urns",
+    "title": "Most popular pet urns and memorials",
+    "meta_description": "A calm guide to popular pet urn and memorial options for families in Yorkshire: ceramic urns, wooden and photo-box urns, bamboo scattering tubes, garden slate markers and memorial jewellery.",
+    "intro": "When your pet's ashes come home, usually in a simple scatter tube or box, there is no rush to decide what happens next. This guide sets out six popular kinds of pet urn and memorial, with examples you can look at in your own time.",
+    "note": "Products shown are examples chosen for families who want to keep, display, scatter or wear a memorial. Prices and availability can change, so please check the details on Amazon.co.uk before buying. Many Yorkshire crematoria also sell urns and keepsakes directly.",
+    "categories": [
+      {
+        "title": "Ceramic urns",
+        "text": "Ceramic urns are a classic choice for keeping ashes at home on a shelf or mantelpiece. They come in a range of shapes and finishes, and many have a gentle inscription or motif.",
+        "asins": [
+          "B07S6X55JS"
+        ]
+      },
+      {
+        "title": "Wooden urns",
+        "text": "Wooden urns, often solid or handmade, suit families who prefer a natural look. Many can be personalised with your pet's name and dates.",
+        "asins": [
+          "B0F3X9456D",
+          "B0CCJRP23B"
+        ]
+      },
+      {
+        "title": "Engraved and personalised photo-box urns",
+        "text": "Photo-box urns combine a place for ashes with a photo or engraved panel of your pet, so the memorial feels personal without needing a large display.",
+        "asins": [
+          "B0C9FYHFQ5"
+        ]
+      },
+      {
+        "title": "Keepsake and scattering tubes",
+        "text": "Scattering tubes make it easy to carry a small amount of ashes to a favourite place, while keepsake tubes can hold a token amount for a relative or friend.",
+        "asins": [
+          "B0DPF9L4WN"
+        ]
+      },
+      {
+        "title": "Garden memorial stones and plaques",
+        "text": "An engraved slate or stone marker can mark a favourite spot in the garden, or sit beside a plant or tree planted in your pet's memory.",
+        "asins": [
+          "B07YK58NHM"
+        ]
+      },
+      {
+        "title": "Memorial jewellery",
+        "text": "Memorial jewellery, such as a photo-engraved necklace, lets you keep a small reminder of your pet close to you every day.",
+        "asins": [
+          "B0FY37XV5V"
+        ]
+      }
+    ],
+    "browse_text": "If you'd like to compare more options, you can browse pet urns, keepsakes and garden memorials more widely:"
+  },
+  "analytics": {
+    "cloudflare_web_analytics_token": "223c7a003d24421983b29747f28724d0",
+    "cloudflare_web_analytics_site_tag": "fba7f6ac268b4de9975b2527b2de5c07",
+    "auto_install": false
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "filename": "hero-yorkshire-pet.webp",
+    "role": "hero",
+    "alt": "A cream-coloured golden retriever resting calmly in long green grass in soft evening light",
+    "source_platform": "Pexels",
+    "source_url": "https://www.pexels.com/photo/golden-retriever-dog-in-sunny-meadow-setting-34060705/",
+    "photographer": "Ar kay",
+    "license": "Pexels License (free commercial use, no attribution required) - https://www.pexels.com/license/",
+    "width": 1200,
+    "height": 675,
+    "size_bytes": 94406
+  },
+  {
+    "filename": "dog-portrait.webp",
+    "role": "dog portrait / provider card",
+    "alt": "A calm, pale golden dog with a dark muzzle lying on green grass",
+    "source_platform": "Pexels",
+    "source_url": "https://www.pexels.com/photo/portrait-of-a-mixed-breed-dog-relaxing-on-grass-31501540/",
+    "photographer": "Alexas Fotos",
+    "license": "Pexels License (free commercial use, no attribution required) - https://www.pexels.com/license/",
+    "width": 800,
+    "height": 533,
+    "size_bytes": 53626
+  },
+  {
+    "filename": "cat-portrait.webp",
+    "role": "cat portrait / provider card",
+    "alt": "A relaxed tabby-and-white cat lying in sunlit grass",
+    "source_platform": "Pexels",
+    "source_url": "https://www.pexels.com/photo/relaxed-domestic-cat-lying-on-grass-in-summer-32320980/",
+    "photographer": "Alexas Fotos",
+    "license": "Pexels License (free commercial use, no attribution required) - https://www.pexels.com/license/",
+    "width": 800,
+    "height": 533,
+    "size_bytes": 54198
+  },
+  {
+    "filename": "small-pet.webp",
+    "role": "small pet / provider card",
+    "alt": "A white-and-brown pet rabbit sitting quietly on a green lawn",
+    "source_platform": "Pexels",
+    "source_url": "https://www.pexels.com/photo/cute-rabbit-on-green-grass-lawn-35687964/",
+    "photographer": "Teodor Buhl",
+    "license": "Pexels License (free commercial use, no attribution required) - https://www.pexels.com/license/",
+    "width": 800,
+    "height": 533,
+    "size_bytes": 54646
+  },
+  {
+    "filename": "garden-memorial.webp",
+    "role": "garden/burial FAQ and guide section",
+    "alt": "A quiet track running through green English countryside fields under a pale blue sky",
+    "source_platform": "Pexels",
+    "source_url": "https://www.pexels.com/photo/scenic-english-countryside-pathway-in-spring-41305629/",
+    "photographer": "Ian",
+    "license": "Pexels License (free commercial use, no attribution required) - https://www.pexels.com/license/",
+    "width": 800,
+    "height": 533,
+    "size_bytes": 53880
+  },
+  {
+    "filename": "horse-equine.webp",
+    "role": "equine cremation card/section",
+    "alt": "A light brown horse grazing peacefully in a green field",
+    "source_platform": "Pexels",
+    "source_url": "https://www.pexels.com/photo/a-horse-is-grazing-on-a-green-field-27583111/",
+    "photographer": "Joost van Os",
+    "license": "Pexels License (free commercial use, no attribution required) - https://www.pexels.com/license/",
+    "width": 800,
+    "height": 533,
+    "size_bytes": 53908
+  }
+]

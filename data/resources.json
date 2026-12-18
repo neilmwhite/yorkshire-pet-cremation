@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0",
+  "hub": {
+    "slug": "resources",
+    "title": "Pet cremation resources and guides",
+    "nav_label": "Resources",
+    "meta_description": "Plain-English guides for Yorkshire pet owners: what to do when a pet dies at home, vet-arranged versus direct cremation costs, low-cost help, how to be sure the ashes are your pet's, and burial and scattering rules.",
+    "intro": "Losing a pet is hard, and there are often practical decisions to make quickly. These guides answer the questions Yorkshire pet owners ask most often, using UK guidance and the details of the crematoria listed in this directory. Start with the guide that fits your situation, or browse the full list of [Yorkshire pet cremation providers](/#providers)."
+  },
+  "pages": [
+    {
+      "slug": "what-to-do-when-your-pet-dies-at-home",
+      "title": "What to do when your pet dies at home",
+      "meta_description": "A calm, practical UK guide to what to do if your pet dies at home overnight or at the weekend: confirming they have passed, keeping them cool, who to call, and arranging collection or drop-off in Yorkshire.",
+      "summary": "The urgent, overnight or weekend guide: confirming your pet has passed, keeping them cool and comfortable, and who to call next.",
+      "schema": "Article",
+      "lead": "If your pet has died at home, especially in the evening, overnight or at the weekend, it is normal to feel shocked and unsure what to do first. There is usually no need to rush. Take a few minutes with your pet, then work through the steps below when you feel ready.",
+      "sections": [
+        {
+          "heading": "1. Check whether your pet has passed",
+          "paragraphs": [
+            "If you are not sure whether your pet has died, or whether they are unconscious or very unwell, treat it as an emergency and phone your vet or your vet's out-of-hours service straight away. They can talk you through what to check and what to do.",
+            "If your pet has clearly passed, there is nothing that needs doing immediately. You can sit with them for as long as you need."
+          ]
+        },
+        {
+          "heading": "2. Keep your pet cool and comfortable",
+          "paragraphs": [
+            "If collection or drop-off will not happen straight away, a few simple steps help keep your pet comfortable and slow natural changes:"
+          ],
+          "list": [
+            "Gently lay your pet in a natural, sleeping position, with their legs tucked in and eyes closed if you can. The body can stiffen within a few hours, so it is easier to do this soon after they pass.",
+            "Wrap them loosely in a blanket, towel or sheet.",
+            "Place them on a waterproof pad, bin bag or tray, as fluids may be released.",
+            "Move them somewhere cool and well ventilated, away from radiators and direct sun, and out of reach of other pets.",
+            "In warm weather, a cool tiled floor, garage or outbuilding can help."
+          ]
+        },
+        {
+          "heading": "3. How long can a pet stay at home before collection?",
+          "paragraphs": [
+            "Many families keep their pet at home overnight, and sometimes over a weekend, before a vet or crematorium collects them or they are taken in. Kept cool and wrapped, this is usually manageable, but a warm room speeds up changes, so choose the coolest suitable place you have.",
+            "If your pet will need to stay at home longer than you expected, or it is very warm, phone the crematorium or your vet and ask what they recommend. Some crematoria can advise on keeping your pet, and some have a chapel of rest or goodbye space."
+          ]
+        },
+        {
+          "heading": "4. Who to call: your vet or a crematorium directly?",
+          "paragraphs": [
+            "You have two main options, and you do not have to decide everything at once.",
+            "**Call your vet or their out-of-hours service.** This is the right first call if you are unsure your pet has died, or if you would like the practice to look after the arrangements. Your vet can usually hold your pet until a crematorium collects them, or until you collect them yourself.",
+            "**Call a pet crematorium directly.** You are not required to go through your vet. You can phone a Yorkshire pet crematorium yourself to arrange home collection or to ask when you can bring your pet in. Many independent crematoria collect from home, which can help if you cannot or do not want to drive.",
+            "Some Yorkshire providers in this directory list home collection or out-of-hours availability:"
+          ],
+          "list": [
+            "[Halifax Pet Cremation Service](/providers/halifax-pet-cremation-service/) in Sowerby Bridge states it is available 24/7 and offers free local collection.",
+            "[Yorkshire Equine & Pet Crematorium](/providers/yorkshire-equine-and-pet-crematorium/) in Shelley, Huddersfield, is open 7 days and lists an out-of-hours emergency service and pet collection.",
+            "[Pet-Crem Ltd](/providers/pet-crem-ltd/) in Maltby, Rotherham, offers home collection and return and states it charges no out-of-hours call-out fees.",
+            "[Halsham Pet Crematorium](/providers/halsham-pet-crematorium/) in Holderness offers home or vet collection, with free collection within 6 miles.",
+            "[The Wild Wood](/providers/the-wild-wood/) in Nostell, Wakefield, offers home or vet collection, with free collection within 10 miles.",
+            "[Infinity Pet Crematorium](/providers/infinity-pet-crematorium/), [Chapel Moor Pet Cremation Service](/providers/chapel-moor-pet-cremation-service/), [High Trees Pet Cremation](/providers/high-trees-pet-cremation/), [Roseberry Pet Crematorium](/providers/roseberry-pet-crematorium/), [Pets at Rest](/providers/pets-at-rest/) and [Wharfedale Pet Cremations](/providers/wharfedale-pet-cremations/) also list home or vet collection.",
+            "The three council-run pet crematoria work differently: [Harrogate](/providers/harrogate-pet-crematorium/) and [Hull](/providers/hull-pet-cremations/) are appointment only, and [Cannon Hall in Barnsley](/providers/cannon-hall-pet-crematorium/) is open Monday to Friday, 9:30am to 3pm, so they may not suit an overnight or weekend call."
+          ],
+          "after": [
+            "Opening hours and collection areas can change, so always confirm when you phone. If you are too upset to drive, ask a friend or family member to help, or ask about collection."
+          ]
+        },
+        {
+          "heading": "5. What happens next",
+          "paragraphs": [
+            "When you speak to a crematorium, you will usually be asked your pet's type and approximate weight, your postcode, whether you would like individual cremation (ashes returned) or communal cremation (no ashes returned), and whether you want collection or will bring your pet in.",
+            "Across Yorkshire providers, ashes are usually ready within 1 to 5 working days. Some crematoria, such as Cannon Hall, Roseberry, CPC Sheffield and All Pets at Peace, can arrange same-day or attended cremations by appointment.",
+            "If cost is a worry, read [low-cost help when you can't afford pet cremation](/resources/low-cost-help-pet-cremation/). To compare prices, see [typical pet cremation costs in Yorkshire](/#pricing)."
+          ]
+        },
+        {
+          "heading": "6. Looking after yourself",
+          "paragraphs": [
+            "Grief for a pet is real, and it can feel very lonely, particularly at night. The Blue Cross Pet Loss Support service is free and confidential, available every day from 8.30am to 8.30pm on 0800 096 6606. Outside those hours, Samaritans can be reached at any time on 116 123."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I keep my pet at home overnight before collection?",
+          "a": "Yes. Many families keep their pet at home overnight, and sometimes over a weekend, before collection or drop-off. Wrap them loosely in a blanket or towel, place them on a waterproof pad, and keep them somewhere cool, well ventilated and away from other pets."
+        },
+        {
+          "q": "Do I have to contact my vet first if my pet dies at home?",
+          "a": "No. If you are unsure whether your pet has died, call your vet or their out-of-hours service. Otherwise, you can contact a Yorkshire pet crematorium directly to arrange collection or drop-off."
+        },
+        {
+          "q": "Which Yorkshire crematoria offer out-of-hours help?",
+          "a": "In this directory, Halifax Pet Cremation Service states it is available 24/7, and Yorkshire Equine & Pet Crematorium lists an out-of-hours emergency service and is open 7 days. Pet-Crem Ltd states it charges no out-of-hours call-out fees. Always confirm availability when you phone."
+        }
+      ]
+    },
+    {
+      "slug": "vet-arranged-vs-booking-direct-pet-cremation",
+      "title": "Vet-arranged versus booking direct: cost comparison",
+      "meta_description": "Compare vet-arranged pet cremation with booking a Yorkshire crematorium directly: why you can choose, when the vet route makes sense, when booking direct may save money, published Yorkshire prices and what to ask.",
+      "summary": "How vet-arranged and direct cremation compare on cost and choice, with published prices from Yorkshire council and private crematoria.",
+      "schema": "Article",
+      "lead": "When a pet dies, many people simply accept the cremation their vet arranges. That can be the easiest route, but it is not the only one. You are free to contact a pet crematorium yourself, and comparing the two can affect both the cost and the choices you have.",
+      "sections": [
+        {
+          "heading": "You are never required to use your vet's crematorium",
+          "paragraphs": [
+            "In the UK, you do not have to use the cremation service your vet offers or recommends. You can ask your vet to release your pet to a crematorium of your choice, collect your pet from the practice yourself, or contact a crematorium directly if your pet died at home.",
+            "It is fine to ask your vet who they use, what it costs, and whether you can arrange cremation yourself instead."
+          ]
+        },
+        {
+          "heading": "Why vet-arranged cremation can cost more",
+          "paragraphs": [
+            "Many veterinary practices do not cremate pets themselves. They pass the pet to a crematorium they work with, and the price you are quoted at the practice can include the practice's own costs for handling, storage, paperwork and transport, on top of the crematorium's fee.",
+            "This does not mean a vet-arranged price is unfair, but it does mean it is worth asking for the cremation cost separately and comparing it with prices published directly by crematoria. Some practices will show you their cremation price list if you ask."
+          ]
+        },
+        {
+          "heading": "Published prices at Yorkshire crematoria",
+          "paragraphs": [
+            "These are published individual cremation prices from Yorkshire providers in this directory, checked on 18 December 2026. They are a guide for comparison, not quotes. Use them alongside whatever price your vet gives you."
+          ],
+          "table": {
+            "caption": "Published individual cremation prices (ashes returned)",
+            "headers": [
+              "Provider",
+              "Type",
+              "Small pet",
+              "Cat",
+              "Small dog"
+            ],
+            "rows": [
+              [
+                "[Hull Pet Cremations](/providers/hull-pet-cremations/)",
+                "Council-run",
+                "£65",
+                "£100",
+                "£125"
+              ],
+              [
+                "[Cannon Hall Pet Crematorium, Barnsley](/providers/cannon-hall-pet-crematorium/)",
+                "Council-run",
+                "£82 (£110 rabbit)",
+                "£132",
+                "£172 (0–10kg)"
+              ],
+              [
+                "[Harrogate Pet Crematorium](/providers/harrogate-pet-crematorium/)",
+                "Council-run",
+                "£84",
+                "£103",
+                "£143 (up to 9.9kg)"
+              ],
+              [
+                "[Yorkshire Pet Crematorium, Leeds](/providers/yorkshire-pet-crematorium/)",
+                "Private",
+                "£120 (mice/budgie)",
+                "£150",
+                "£180"
+              ],
+              [
+                "[Infinity Pet Crematorium](/providers/infinity-pet-crematorium/)",
+                "Private",
+                "from £95",
+                "from £155",
+                "from £185"
+              ],
+              [
+                "[Pet-Crem Ltd, Rotherham](/providers/pet-crem-ltd/)",
+                "Private",
+                "£50",
+                "£160",
+                "£160"
+              ],
+              [
+                "[Halsham Pet Crematorium](/providers/halsham-pet-crematorium/)",
+                "Private",
+                "£85 (under 1kg)",
+                "£165",
+                "£185 (4–9kg)"
+              ],
+              [
+                "[Wharfedale Pet Cremations](/providers/wharfedale-pet-cremations/)",
+                "Private",
+                "from £140",
+                "from £210",
+                "from £230"
+              ],
+              [
+                "[CPC Sheffield](/providers/cpc-sheffield/)",
+                "Private",
+                "£175 (under 3kg)",
+                "£210",
+                "£245 (under 10kg)"
+              ]
+            ]
+          },
+          "after": [
+            "The three council-run crematoria generally publish the lowest prices, but they work by appointment and may be less flexible on collection. Larger dogs cost more: published prices for the largest dogs range up to £245 at Hull, £245 at Harrogate and £335 at Cannon Hall.",
+            "Communal cremation, where ashes are not returned, is cheaper again where offered: CPC Sheffield publishes £40 to £85 and Pet-Crem Ltd publishes £80 to £140 for its non-return option, depending on size. See the full [pricing guide](/#pricing)."
+          ]
+        },
+        {
+          "heading": "When going through your vet makes sense",
+          "list": [
+            "Your pet is being put to sleep at the practice and you would rather not handle transport or paperwork yourself.",
+            "You are too upset or unwell to make calls, or you have no one to help.",
+            "Your pet dies at the practice out of hours and the practice can keep them safely until arrangements are made.",
+            "The price difference is small for you and convenience matters more."
+          ],
+          "after": [
+            "If you do go through your vet, you can still ask which crematorium will be used and whether the cremation will be individual."
+          ]
+        },
+        {
+          "heading": "When booking direct may be better",
+          "list": [
+            "You want to compare published prices and choose the crematorium yourself.",
+            "You would like to bring your pet in and spend time in a farewell room, goodbye room or chapel of rest. Several Yorkshire providers, including Harrogate, Cannon Hall, Infinity, Halsham, Wharfedale and All Pets at Peace, list one.",
+            "You would like home collection arranged directly with the crematorium.",
+            "You want to ask detailed questions about identification and tracking before booking (see [how to know the ashes are genuinely your pet's](/resources/how-to-know-pet-ashes-are-yours/))."
+          ]
+        },
+        {
+          "heading": "What to ask",
+          "paragraphs": [
+            "**Ask your vet:**"
+          ],
+          "list": [
+            "What is the price for cremation on its own, separate from any treatment or euthanasia fee?",
+            "Is it individual or communal cremation, and will the ashes be returned?",
+            "Which crematorium do you use?",
+            "Can I arrange cremation myself, and when can I collect my pet?"
+          ],
+          "after_heading": "**Ask the crematorium:**",
+          "after_list": [
+            "What is the total price for my pet's weight, including VAT and a scatter tube or box?",
+            "Do you collect from my home or my vet, and is there a charge?",
+            "Is the cremation strictly individual, and how do you track my pet?",
+            "How long until the ashes are ready, and how are they returned?"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "low-cost-help-pet-cremation",
+      "title": "Low-cost help when you can't afford pet cremation",
+      "meta_description": "Practical, compassionate UK options when pet cremation costs feel too much: the lowest published Yorkshire prices, communal cremation, lawful home burial, pet insurance and honest advice about charity support.",
+      "summary": "Compassionate, practical options when cost is a worry, including the lowest published Yorkshire prices, communal cremation and home burial.",
+      "schema": "Article",
+      "lead": "Worrying about money at the same time as losing a pet can feel overwhelming, and there is no shame in looking for a lower-cost option. There are several legitimate ways to say goodbye with care without paying for the most expensive service.",
+      "sections": [
+        {
+          "heading": "Lowest-cost options in Yorkshire",
+          "paragraphs": [
+            "These are published prices from Yorkshire providers in this directory, checked on 18 December 2026. Always confirm the current price when you phone."
+          ],
+          "list": [
+            "**Communal (non-return) cremation**, where your pet is cremated with other pets and ashes are not returned: [CPC Sheffield](/providers/cpc-sheffield/) publishes £40 for a small pet, £45 for a cat, £70 for a dog under 40kg and £85 for XL and giant dogs. [Pet-Crem Ltd](/providers/pet-crem-ltd/) publishes £80 to £140 for its non-return option, depending on size.",
+            "**Council-run individual cremation** (ashes returned): [Hull Pet Cremations](/providers/hull-pet-cremations/) from £65 for a small pet or rabbit, £100 for a cat or toy dog and £125 for a small dog. [Harrogate Pet Crematorium](/providers/harrogate-pet-crematorium/) from £84, £103 and £143. [Cannon Hall Pet Crematorium, Barnsley](/providers/cannon-hall-pet-crematorium/) from £82 for a small pet, £132 for a cat and £172 for a dog up to 10kg.",
+            "**Lower-priced private individual cremation for small pets**: [Pet-Crem Ltd](/providers/pet-crem-ltd/) from £50 for small pets, [Halsham Pet Crematorium](/providers/halsham-pet-crematorium/) from £85 for a tiny companion under 1kg, and [All Pets at Peace](/providers/all-pets-at-peace/) from £90 for a tiny companion under 2kg."
+          ],
+          "after": [
+            "If you choose communal cremation, remember that individual ashes cannot be returned. Ask whether the provider scatters or buries communal ashes in a garden of remembrance; CPC Sheffield, for example, lists one. Compare all options in the [pricing guide](/#pricing)."
+          ]
+        },
+        {
+          "heading": "Home garden burial, if you own your home",
+          "paragraphs": [
+            "Environment Agency guidance for England says you do not need permission to bury small domestic pets such as a dog or cat on your own land, for example in your back garden. If you own your home and have a suitable garden, this can be a low-cost and personal option.",
+            "If you rent, or live in a council or housing association property, you would need the landlord's written permission first. Read [rules on burying a pet in a rented or council property and where ashes can be scattered](/resources/burying-pet-rented-council-property-scattering-ashes/)."
+          ]
+        },
+        {
+          "heading": "Check your pet insurance",
+          "paragraphs": [
+            "Some pet insurance policies include cover towards the cost of euthanasia, cremation or burial, sometimes described as bereavement or end-of-life cover. Check your policy documents or phone your insurer to ask before you book, and ask what evidence they need, such as an invoice from the vet or crematorium."
+          ]
+        },
+        {
+          "heading": "Talk honestly to your vet or crematorium",
+          "paragraphs": [
+            "It is fine to say that cost is a concern. Ask your vet whether communal cremation is available through them and what it costs, and ask crematoria directly for their lowest-cost option. Some offer a cremation-only option where ashes are not returned; [Roseberry Pet Crematorium](/providers/roseberry-pet-crematorium/), for example, lists a cremation-only option with ashes scattered on the owner's behalf.",
+            "If your vet has arranged treatment or euthanasia, ask for the cremation cost to be shown separately so you can compare. See [vet-arranged versus booking direct](/resources/vet-arranged-vs-booking-direct-pet-cremation/)."
+          ]
+        },
+        {
+          "heading": "What UK charities can and can't help with",
+          "paragraphs": [
+            "Animal charities can be a lifeline, but it helps to know what they cover."
+          ],
+          "list": [
+            "**PDSA** helps eligible owners who receive certain benefits and live within the catchment area of a PDSA Pet Hospital or Pet Care practice. Its support is for veterinary treatment and medicines, and PDSA states it is not able to provide financial aid.",
+            "**Blue Cross** and the **RSPCA** run eligibility-based veterinary support in some areas. This is mainly aimed at veterinary care rather than paying for private individual cremation, so check directly what is available where you live.",
+            "**Blue Cross Pet Loss Support** is free and confidential emotional support, available every day from 8.30am to 8.30pm by phone on 0800 096 6606, webchat or email."
+          ],
+          "after": [
+            "In short, charity support is means-tested or eligibility-based and is unlikely to pay for private individual cremation, but communal cremation, council crematoria and, where allowed, home burial can all keep costs down."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "how-to-know-pet-ashes-are-yours",
+      "title": "How to know the ashes are genuinely your pet's",
+      "meta_description": "Answers to the biggest trust worry about pet cremation: how individual cremation differs from communal or partitioned cremation, what APPCC membership means, and the identification questions to ask a Yorkshire crematorium before booking.",
+      "summary": "The biggest trust worry answered: individual versus communal cremation, what APPCC membership means, and the tracking questions to ask before booking.",
+      "schema": "FAQPage",
+      "lead": "Many people worry quietly about whether the ashes they receive really belong to their own pet. It is a fair question to ask. A reputable crematorium will be happy to explain exactly how it keeps each pet identified, and asking before you book is the best way to feel confident.",
+      "faqs": [
+        {
+          "q": "How does individual pet cremation work?",
+          "a": "In a true individual cremation, your pet is placed in the cremation chamber alone, so the ashes returned to you belong solely to your companion. Your pet is logged on arrival with an identification tag or tracking record, and afterwards the remains are cooled, processed into ashes and placed in a scatter tube, pouch or urn."
+        },
+        {
+          "q": "What is the difference between individual, communal and partitioned cremation?",
+          "a": "With individual cremation, your pet is cremated alone and their ashes are returned to you. With communal cremation, sometimes called non-return cremation, pets are cremated together and individual ashes cannot be separated or returned. A partitioned cremation places more than one pet in the chamber at the same time, separated by dividers. If you want your pet cremated alone, ask specifically whether the cremation is strictly individual and not partitioned."
+        },
+        {
+          "q": "Which Yorkshire crematoria only offer individual cremation?",
+          "a": "Several providers in this directory state that they offer individual cremation only, including Yorkshire Pet Crematorium in Leeds, which states it does not carry out multiple cremations, Wharfedale Pet Cremations and Halifax Pet Cremation Service. Halsham Pet Crematorium also states individual cremation only."
+        },
+        {
+          "q": "What does APPCC membership mean?",
+          "a": "The Association of Private Pet Cemeteries and Crematoria (APPCC) is a trade association with a code of practice and inspections for member pet cemeteries and crematoria. Membership is one sign that a provider has agreed to be checked against those standards. You can look up members in the APPCC Find a Member directory."
+        },
+        {
+          "q": "Are Yorkshire crematoria that are not APPCC members less reputable?",
+          "a": "Not necessarily. Many independent and council-run crematoria are reputable without APPCC membership. In this directory, only All Pets at Peace near Doncaster is currently a verified APPCC member. York Pet Crematorium and Doncaster Pet Crematorium state that they are accredited by the IAOPCC, a different organisation. Clear answers about individual cremation, transparent prices and a willingness to explain tracking are good signs wherever you book."
+        },
+        {
+          "q": "What identification questions should I ask before booking?",
+          "a": "Ask: Will my pet be given a unique identification tag or disc that stays with them throughout the cremation? Is the cremation strictly individual, with my pet alone in the chamber? Can I bring my pet in myself, or wait or attend the cremation? Will I receive a cremation certificate? How will the ashes be labelled and returned?"
+        },
+        {
+          "q": "Can I bring my pet to the crematorium myself or attend?",
+          "a": "Often, yes. Several Yorkshire crematoria have a farewell room, goodbye room or chapel of rest, and some, such as Cannon Hall, Roseberry, CPC Sheffield and All Pets at Peace, can arrange same-day or attended cremations by appointment, sometimes for an extra fee. WJW Pet Cremation Services in Rotherham asks owners to bring their pet themselves by appointment. Bringing your pet in directly means you hand them over in person."
+        },
+        {
+          "q": "What do real pet ashes look like, and how much should there be?",
+          "a": "Pet ashes are usually a fine, pale grey powder, sometimes with small fragments. The amount depends mainly on your pet's size and bone structure, so there is no single correct weight. If the amount or appearance seems very different from what you expected, contact the crematorium and ask them to explain their process and records."
+        },
+        {
+          "q": "Does a cremation certificate prove the ashes are my pet's?",
+          "a": "A cremation certificate records that your pet was cremated, but on its own it cannot prove the ashes are theirs. The more important reassurance is the crematorium's identification process from arrival to return, so ask how tags or records are kept with your pet throughout."
+        }
+      ]
+    },
+    {
+      "slug": "burying-pet-rented-council-property-scattering-ashes",
+      "title": "Rules on burying a pet in a rented or council property and where ashes can be scattered",
+      "meta_description": "Plain-English UK guidance on burying a pet when you rent or live in a council or housing association home, garden burial rules if you own your home, and where pet ashes can be scattered.",
+      "summary": "UK rules on home burial when you rent or live in council housing, and the more flexible options for scattering pet ashes.",
+      "schema": "FAQPage",
+      "lead": "If you would like your pet to rest somewhere close to home, the rules depend on whether you want to bury your pet or scatter their ashes, and on who owns the land. Burial is quite restricted; scattering ashes is much more flexible.",
+      "faqs": [
+        {
+          "q": "Can I bury my pet in the garden if I own my home?",
+          "a": "Yes. Environment Agency guidance for England says you do not need permission to bury small domestic pets such as a dog or cat on your own land, for example in your back garden. Larger pet animals, such as a pet horse, have extra groundwater guidance, and your local council's animal health office can advise."
+        },
+        {
+          "q": "Can I bury my pet in a rented, council or housing association garden?",
+          "a": "Not without permission. A rented garden is not your own land, so you should get explicit written permission from your landlord, council or housing association before burying a pet there. Even with permission, you may have to move out one day and leave your pet behind, so many renters choose individual cremation instead."
+        },
+        {
+          "q": "Can I bury my pet in a public park, woodland or by the roadside?",
+          "a": "No. Burying a pet in a public park, woodland, beach, common, roadside verge or other land you do not own, without the landowner's explicit permission, is not allowed. Lawful alternatives are individual or communal cremation, or burial in a registered pet cemetery."
+        },
+        {
+          "q": "How deep should a garden burial be, and where should I avoid?",
+          "a": "Bury your pet deep enough that wildlife will not disturb the grave, commonly with at least 2 to 3 feet (60 to 90 cm) of soil above the body. Choose a spot away from watercourses, drains, wells and buried pipes or cables, and use a biodegradable wrapping such as cotton or cardboard rather than plastic. If your pet died of a notifiable or hazardous disease, ask your vet for advice first."
+        },
+        {
+          "q": "Where can I scatter my pet's ashes?",
+          "a": "The Environment Agency says you do not need permission to scatter or bury ashes from a single pet cremation on your own land, or to make any formal record of doing so. If you want to scatter ashes on someone else's land, you should get the landowner's permission. Public parks, beaches and countryside are often possible with the agreement of whoever manages the land, such as the local council, the National Trust or Forestry England."
+        },
+        {
+          "q": "Can I scatter pet ashes in a river, lake or at sea?",
+          "a": "The Environment Agency advises that if you scatter ashes across surface waters, such as a river, you should make sure the effect on the environment and wildlife is minimal and that it will not affect other watercourse users, and you should not scatter any memorabilia or other items. Avoid protected conservation sites, and check with the landowner or site manager if you are unsure."
+        },
+        {
+          "q": "Can I scatter ashes in a rented or council garden?",
+          "a": "Scattering a small amount of ashes in a garden is very different from burying a body, but because the garden belongs to your landlord, council or housing association, it is sensible to ask them first. You can also keep the ashes until you have a place of your own."
+        },
+        {
+          "q": "What if I would rather keep my pet's ashes?",
+          "a": "You do not have to scatter or bury ashes at all. Many families keep them at home in the scatter tube or box they are returned in, or move them later into an urn or keepsake. See our guide to the [most popular pet urns and memorials](/most-popular-pet-urns/)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Environment Agency: Animal burials, prevent groundwater pollution (GOV.UK)",
+          "url": "https://www.gov.uk/guidance/animal-burials-prevent-groundwater-pollution"
+        },
+        {
+          "label": "Environment Agency: Scattering or burying pet ash at a pet cemetery, RPS 310 (GOV.UK)",
+          "url": "https://www.gov.uk/government/publications/scattering-or-burying-pet-ash-at-a-pet-cemetery-rps-310"
+        }
+      ]
+    }
+  ]
+}
