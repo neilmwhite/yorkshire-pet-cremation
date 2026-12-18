@@ -283,7 +283,7 @@ function emailBox(cfg) {
 '        <label class="consent"><input type="checkbox" name="consent" value="yes" required> <span>' + esc(e.consent) + '</span></label>',
 '        <button type="submit">' + esc(e.button) + '</button>',
 '        <p class="signup-status" id="signup-status" role="status" aria-live="polite"></p>',
-'        <p class="small">We\'ll only use your email for these updates. Read our <a href="/privacy/">privacy notice</a>. ' + esc(cfg.legal_footer) + '.</p>',
+'        <p class="small">We\'ll only use your email for these updates. Read our <a href="/privacy/">privacy notice</a>.</p>',
 '      </form>',
 '    </div>',
 '  </section>'].join("\n");
@@ -544,7 +544,7 @@ function privacyPage(cfg) {
 '    <div class="wrap narrow">',
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '      <h1>Privacy notice — ' + esc(cfg.directory_name) + '</h1>',
-'      <p>' + esc(cfg.legal_footer) + ', ' + esc(cfg.business_address) + '. Expert Media is the controller of the personal data described here.</p>',
+'      <p>Expert Media, ' + esc(cfg.business_address) + ', is the controller of the personal data described here.</p>',
 '',
 '      <h2>What we collect</h2>',
 '      <ul>',
@@ -575,7 +575,7 @@ function privacyPage(cfg) {
 '      <p class="small">Last updated: ' + esc(cfg.last_updated) + '</p>',
 '    </div>',
 '  </article>'].join("\n");
-  return layout(cfg, { title: "Privacy notice | " + cfg.directory_name, description: "Privacy notice for the " + cfg.directory_name + ", a trading name of Expert Media.", canonical: cfg.base_url + "/privacy/", body });
+  return layout(cfg, { title: "Privacy notice | " + cfg.directory_name, description: "Privacy notice for the " + cfg.directory_name + ".", canonical: cfg.base_url + "/privacy/", body });
 }
 
 
@@ -624,7 +624,6 @@ cats,
 '      </div>',
 generic ? '      <div class="callout"><p>' + esc(pg.browse_text || "") + '</p><p>' + affLink(generic) + '</p></div>' : "",
 '      <p class="small">' + esc(m.disclosure || "") + '</p>',
-'      <p class="small">' + esc(cfg.legal_footer) + '.</p>',
 '      <p class="back"><a href="/#memorials">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].filter(Boolean).join("\n");
@@ -696,14 +695,13 @@ function contactPage(cfg) {
 '        <div class="hp" aria-hidden="true"><label for="contact-company">Leave this field empty</label><input type="text" id="contact-company" name="company" tabindex="-1" autocomplete="off"></div>',
 '        <button type="submit">Send message</button>',
 '        <p class="signup-status" id="contact-status" role="status" aria-live="polite"></p>',
-'        <p class="small">Expert Media only uses your details to reply to your enquiry. Read our <a href="/privacy/">privacy notice</a>. ' + esc(cfg.legal_footer) + '.</p>',
+'        <p class="small">Expert Media only uses your details to reply to your enquiry. Read our <a href="/privacy/">privacy notice</a>.</p>',
 '      </form>',
-'      <p class="small">' + esc(cfg.legal_footer) + ', ' + esc(cfg.business_address) + '.</p>',
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>',
 contactScript].join("\n");
-  return layout(cfg, { title: "Contact | " + cfg.directory_name, description: "Contact the " + cfg.directory_name + ", a trading name of Expert Media. Send a message or email " + cfg.contact_email + ".", canonical, body, jsonLd: [breadcrumb] });
+  return layout(cfg, { title: "Contact | " + cfg.directory_name, description: "Contact the " + cfg.directory_name + ". Send a message or email " + cfg.contact_email + ".", canonical, body, jsonLd: [breadcrumb] });
 }
 
 // ---- Resources section (data/resources.json) ----
@@ -813,7 +811,6 @@ isFaq ? renderFaqs(pg.faqs || [], true) : (pg.sections || []).map(renderSection)
 (pg.sources || []).length ? '      <h2>Sources</h2>\n      <ul class="guide-list">' + pg.sources.map((s) => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a></li>').join("") + '</ul>' : "",
 '      <p class="small">Guide last checked ' + esc(cfg.last_updated) + '. Details and prices can change, so please confirm directly with each provider.</p>',
 relatedGuides(res, pg.slug),
-'      <p class="small">' + esc(cfg.legal_footer) + ', ' + esc(cfg.business_address) + '.</p>',
 '    </div>',
 '  </article>'].filter(Boolean).join("\n");
   return layout(cfg, { title: pg.title + " | " + cfg.directory_name, description: pg.meta_description, canonical, body, jsonLd });
@@ -843,7 +840,6 @@ function resourcesHubPage(cfg, res) {
 '      <div class="info-grid resource-grid">',
 cards,
 '      </div>',
-'      <p class="small">' + esc(cfg.legal_footer) + ', ' + esc(cfg.business_address) + '.</p>',
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].join("\n");
