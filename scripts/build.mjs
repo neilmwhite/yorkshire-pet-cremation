@@ -71,7 +71,7 @@ ldHtml,
 '<a class="skip" href="#main">Skip to content</a>',
 '<header class="site-header">',
 '  <div class="wrap header-inner">',
-'    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>' + esc(cfg.directory_name) + '</a>',
+'    <a class="brand" href="/"><svg class="brand-mark" viewBox="0 0 32 32" width="20" height="20" aria-hidden="true" focusable="false"><g fill="var(--accent)"><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(72 16 16)"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(144 16 16)"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(216 16 16)"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="3" fill="#efe8dc"/></svg>' + esc(cfg.directory_name) + '</a>',
 '    <nav aria-label="Main"><a href="/#providers">Providers</a> <a href="/#pricing">Prices</a> <a href="/#faq">FAQs</a> <a href="/#updates">Updates</a>' + (cfg.memorials_page ? ' <a href="/' + esc(cfg.memorials_page.slug) + '/">' + esc(cfg.memorials_page.nav_label || "Pet Urns") + '</a>' : "") + ' <a href="/resources/">Resources</a> <a href="/privacy/">Privacy</a> <a href="/contact/">Contact</a></nav>',
 '  </div>',
 '</header>',
@@ -978,7 +978,7 @@ const css = [
 ".site-header{background:var(--surface);border-bottom:1px solid var(--line)}",
 ".header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding-top:.9rem;padding-bottom:.9rem}",
 ".brand{display:flex;align-items:center;gap:.55rem;font-family:Georgia,serif;font-size:1.1rem;color:var(--ink);text-decoration:none}",
-".brand-mark{width:14px;height:14px;border-radius:50% 50% 50% 0;background:var(--accent);transform:rotate(-45deg);display:inline-block}",
+".brand-mark{width:20px;height:20px;flex:none;display:block}",
 ".site-header nav{display:flex;flex-wrap:wrap;gap:.2rem .9rem}",
 ".site-header nav a{text-decoration:none;color:var(--muted);font-size:.96rem}",
 ".hero{padding:2.2rem 0 2rem;border-bottom:1px solid var(--line)}",
@@ -1142,7 +1142,7 @@ const css = [
 ".landing-card h3{margin-top:0}",
 ""].join("\n");
 
-const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#f7f4ef"/><path d="M16 26C9 21 6 17 6 12.5 6 9 8.5 7 11 7c2 0 3.8 1 5 2.8C17.2 8 19 7 21 7c2.5 0 5 2 5 5.5C26 17 23 21 16 26z" fill="#5b7a6a"/></svg>\n';
+const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#f7f4ef"/><g fill="#5b7a6a"><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(72 16 16)"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(144 16 16)"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(216 16 16)"/><ellipse cx="16" cy="9.4" rx="4.3" ry="6.2" transform="rotate(288 16 16)"/></g><circle cx="16" cy="16" r="3" fill="#f7f4ef"/></svg>\n';
 
 function write(rel, content) {
   const f = path.join(OUT, rel);
