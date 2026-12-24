@@ -116,15 +116,19 @@ function priceLine(p) {
   return '<p class="price price-muted">Prices on request</p>';
 }
 
+// Location line as plain text: town · postcode · area (missing parts left out, no stray separators).
+function placeText(p, withPostcode) {
+  return [p.town, withPostcode ? p.postcode : "", p.area].map((x) => (x == null ? "" : String(x).trim())).filter(Boolean).map(esc).join(" · ");
+}
+
 function card(p) {
   return '    <article class="card' + (p.featured === true ? " is-featured" : "") + '" id="' + esc(p.slug) + '" data-area="' + esc(p.area) + '" data-individual="' + hasIndividual(p) + '" data-prices="' + (p.pricing_public === true) + '">\n' +
 '      ' + badges(p) + '\n' +
-'      <h3 class="card-title"><a href="/providers/' + esc(p.slug) + '/">' + esc(p.name) + '</a></h3>\n' +
-'      <p class="card-place">' + esc(p.town) + (p.postcode ? " · " + esc(p.postcode) : "") + ' <span class="area-pill">' + esc(p.area) + '</span></p>\n' +
+'      <h3 class="card-title"><a href="/providers/' + esc(p.slug) + '/">' + esc(p.name) + '</a><span class="card-chevron" aria-hidden="true">&rsaquo;</span></h3>\n' +
+'      <p class="card-place">' + placeText(p, true) + '</p>\n' +
 '      <ul class="tags">' + (p.services || []).map((s) => '<li>' + esc(tag(s)) + '</li>').join("") + '</ul>\n' +
 '      ' + priceLine(p) + '\n' +
 '      <div class="card-contacts">\n      ' + contacts(p) + '\n      </div>\n' +
-'      <a class="more" href="/providers/' + esc(p.slug) + '/">More details</a>\n' +
 '    </article>';
 }
 
@@ -540,7 +544,7 @@ function providerPage(cfg, p) {
 '      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/#providers">Providers</a> › <span>' + esc(p.name) + '</span></nav>',
 '      ' + badges(p),
 '      <h1>' + esc(p.name) + '</h1>',
-'      <p class="card-place">' + esc(p.town) + ' <span class="area-pill">' + esc(p.area) + '</span></p>',
+'      <p class="card-place">' + placeText(p, false) + '</p>',
 p.notes ? '      <p class="lead">' + esc(p.notes) + '</p>' : "",
 arrangeBlock(p),
 '      <dl class="facts">',
@@ -1004,13 +1008,21 @@ const css = [
 ".grid{display:grid;grid-template-columns:1fr;gap:1rem}",
 "@media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}",
 "@media (min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}",
-".card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;box-shadow:0 1px 2px rgba(40,40,30,.04)}",
+".card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;box-shadow:0 1px 2px rgba(40,40,30,.04);transition:border-color .18s ease,box-shadow .18s ease,background-color .18s ease}",
 ".card[hidden]{display:none}",
 ".card.is-featured{border-color:var(--warm);background:#fffaf4}",
+".card:hover{border-color:#c9bfb0;box-shadow:0 4px 14px rgba(40,40,30,.08)}",
+".card.is-featured:hover{border-color:#a9794d}",
+".card:focus-within{outline:3px solid var(--warm);outline-offset:2px}",
+".card-title{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}",
 ".card-title a{color:inherit;text-decoration:none}",
-".card-title a:hover{text-decoration:underline}",
+".card-title a::after{content:\"\";position:absolute;inset:0;border-radius:inherit;z-index:1}",
+".card-title a:focus-visible{outline:none}",
+".card:hover .card-title a{text-decoration:underline}",
+".card-chevron{flex:none;color:var(--muted);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:1.6rem;line-height:1.05;transition:transform .18s ease,color .18s ease}",
+".card:hover .card-chevron{transform:translateX(3px);color:var(--accent-dark)}",
+"@media (prefers-reduced-motion:reduce){.card,.card-chevron{transition:none}.card:hover .card-chevron{transform:none}}",
 ".card-place{margin:0;color:var(--muted);font-size:.95rem}",
-".area-pill{display:inline-block;margin-left:.3rem;padding:.05rem .5rem;border-radius:999px;background:var(--accent-soft);color:var(--accent-dark);font-size:.8rem}",
 ".badges{display:flex;gap:.4rem;flex-wrap:wrap}",
 ".badge{font-size:.75rem;letter-spacing:.02em;padding:.1rem .55rem;border-radius:999px;text-transform:uppercase}",
 ".badge-featured{background:var(--warm-soft);color:#7a5530}",
@@ -1020,6 +1032,7 @@ const css = [
 ".price{margin:.2rem 0;font-size:.97rem}",
 ".price-muted{color:var(--muted)}",
 ".card-contacts{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:auto;padding-top:.4rem;font-size:.95rem}",
+".card .card-contacts a{position:relative;z-index:2}",
 ".more{font-size:.92rem;margin-top:.3rem}",
 ".no-results{color:var(--muted)}",
 ".band{padding:2.5rem 0;border-top:1px solid var(--line)}",
@@ -1262,7 +1275,7 @@ function landingProviderCard(p) {
   return [
 '        <article class="info-card landing-card">',
 '          <h3><a href="/providers/' + esc(p.slug) + '/">' + esc(p.name) + '</a></h3>',
-'          <p class="card-place">' + esc(p.town) + (p.postcode ? " · " + esc(p.postcode) : "") + ' <span class="area-pill">' + esc(p.area) + '</span></p>',
+'          <p class="card-place">' + placeText(p, true) + '</p>',
 p.notes ? '          <p>' + esc(p.notes) + '</p>' : "",
 '          <p class="price">' + (p.starting_price ? 'Individual cremation from <strong>' + esc(p.starting_price) + '</strong>' : esc(priceText(p))) + '</p>',
 tiers.length ? '          <ul class="tier-list">' + tiers.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "",
