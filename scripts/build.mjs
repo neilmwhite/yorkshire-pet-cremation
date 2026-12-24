@@ -151,6 +151,7 @@ function pricingSection(cfg, credits) {
 cards,
 '      </div>',
 g.communal_note ? '      <p class="callout">' + esc(g.communal_note) + '</p>' : "",
+'      ' + discountsParagraph(),
 g.sources_note ? '      <p class="small">' + esc(g.sources_note) + '</p>' : "",
 '    </div>',
 '  </section>'
@@ -373,6 +374,22 @@ function indexPage(cfg, providers, credits) {
   const jsonLd = [
     {
       "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": cfg.base_url + "/#organization",
+      "name": cfg.directory_name,
+      "url": cfg.base_url + "/",
+      "description": cfg.meta_description,
+      "areaServed": cfg.areas.map((a) => ({ "@type": "AdministrativeArea", "name": a })),
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": cfg.contact_email,
+        "url": cfg.base_url + "/contact/"
+      },
+      "parentOrganization": { "@type": "Organization", "name": "Expert Media" }
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "WebSite",
       "name": cfg.directory_name,
       "url": cfg.base_url + "/",
@@ -448,6 +465,12 @@ checklistSection(cfg),
 '',
 townsSection(cfg),
 '',
+'  <section class="band" id="local-pages" aria-label="Local and cost pages">',
+'    <div class="wrap">',
+localPagesLinks("Pet cremation near Leeds, Sheffield, York and Hull, and Yorkshire costs"),
+'    </div>',
+'  </section>',
+'',
 faqSection(cfg),
 '',
 emailBox(cfg),
@@ -478,6 +501,7 @@ function providerPage(cfg, p) {
   } else {
     rows.push(["Prices", p.starting_price ? "From " + esc(p.starting_price) : p.pricing_public === true ? 'Published on the <a href="' + esc(p.website) + '" rel="noopener" target="_blank">provider\'s website</a>' : "On request from the provider"]);
   }
+  rows.push(["Hours &amp; availability", availabilityHtml(p)]);
   if (p.appcc_member === true) rows.push(["Accreditation", "APPCC member (verified)"]);
   if (p.phone) rows.push(["Phone", p.phone.split("/").map((n) => '<a href="' + esc(telHref(n.trim())) + '">' + esc(n.trim()) + '</a>').join(" / ")]);
   if (p.email) rows.push(["Email", '<a href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a>']);
@@ -518,6 +542,7 @@ function providerPage(cfg, p) {
 '      <h1>' + esc(p.name) + '</h1>',
 '      <p class="card-place">' + esc(p.town) + ' <span class="area-pill">' + esc(p.area) + '</span></p>',
 p.notes ? '      <p class="lead">' + esc(p.notes) + '</p>' : "",
+arrangeBlock(p),
 '      <dl class="facts">',
 '        ' + rows.map(([k, v]) => '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>').join("\n        "),
 '      </dl>',
@@ -840,6 +865,7 @@ function resourcesHubPage(cfg, res) {
 '      <div class="info-grid resource-grid">',
 cards,
 '      </div>',
+localPagesLinks("Local and cost pages"),
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].join("\n");
@@ -859,6 +885,9 @@ function buildLlmsTxt(cfg, providers) {
     "> " + cfg.meta_description,
     "",
     "- Website: " + cfg.base_url + "/",
+    "- Provider feed (read-only JSON): " + cfg.base_url + "/providers.json",
+    "- OpenAPI description: " + cfg.base_url + "/openapi.json",
+    "- Agent card: " + cfg.base_url + "/.well-known/agent-card.json",
     "- Region: " + cfg.region_name + " (" + cfg.areas.join(", ") + ")",
     "- Last checked: " + cfg.last_updated,
     "- Contact: " + cfg.contact_email,
@@ -881,6 +910,7 @@ function buildLlmsTxt(cfg, providers) {
     lines.push("- [" + res.hub.title + "](" + cfg.base_url + "/resources/): " + plainText(res.hub.intro));
     for (const pg of res.pages) lines.push("  - [" + pg.title + "](" + cfg.base_url + "/resources/" + pg.slug + "/): " + pg.summary);
   }
+    for (const pg of AEO_PAGES) lines.push("- [" + pg.title + "](" + cfg.base_url + "/" + pg.slug + "/)");
   lines.push("- [Privacy Notice](" + cfg.base_url + "/privacy/): Expert Media privacy and data handling notice.");
   lines.push("- [Contact](" + cfg.base_url + "/contact/): Contact form and email address (" + cfg.contact_email + ") for questions, corrections and listing enquiries.");
   lines.push("");
@@ -1085,6 +1115,18 @@ const css = [
 ".related-guides h2{margin-top:0}",
 ".resource-card h2{font-size:1.15rem;margin-top:0}",
 ".resource-card .more{margin-top:.6rem}",
+"/* AEO draft additions */",
+".arrange{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:1rem 1.15rem;margin:1.2rem 0}",
+".arrange h2{font-size:1.25rem;margin-bottom:.4rem}",
+".arrange-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}",
+".arrange-hours{margin:.4rem 0}",
+".avail-list{margin:0;padding-left:1.1rem}",
+".avail-list li{margin:.15rem 0}",
+".local-pages-title{font-size:1.2rem}",
+".local-pages ul{padding-left:1.2rem}",
+".local-pages li{margin:.25rem 0}",
+".landing-page h2{margin-top:1.8rem}",
+".landing-card h3{margin-top:0}",
 ""].join("\n");
 
 const favicon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#f7f4ef"/><path d="M16 26C9 21 6 17 6 12.5 6 9 8.5 7 11 7c2 0 3.8 1 5 2.8C17.2 8 19 7 21 7c2.5 0 5 2 5 5.5C26 17 23 21 16 26z" fill="#5b7a6a"/></svg>\n';
@@ -1110,6 +1152,397 @@ function copyImages() {
   return count;
 }
 
+
+// ---- AEO draft additions (local draft only, 24 Dec 2026) ----
+function loadAvailability(cfg) {
+  const p = path.join(ROOT, "data", (cfg.region_slug || "yorkshire") + "-availability.json");
+  if (!fs.existsSync(p)) return {};
+  try { return JSON.parse(fs.readFileSync(p, "utf8")).providers || {}; } catch (_) { return {}; }
+}
+const availOf = (p) => p._avail || {};
+const CONFIRM_HOURS = "Please confirm opening hours and same-day availability directly with this provider.";
+
+function priceText(p) {
+  if (p.starting_price) return "From " + p.starting_price;
+  if (p.pricing_public === true) return "Published on the provider's website";
+  return "On request";
+}
+
+function tierParts(p) {
+  const t = p.pricing_tiers;
+  if (!t) return [];
+  const parts = [];
+  if (t.small_pet) parts.push("Small pets: " + t.small_pet);
+  if (t.cat) parts.push("Cats: " + t.cat);
+  if (t.dog_small) parts.push("Small dogs: " + t.dog_small);
+  if (t.dog_medium) parts.push("Medium dogs: " + t.dog_medium);
+  if (t.dog_large) parts.push("Large / XL dogs: " + t.dog_large);
+  if (t.communal) parts.push("Communal / non-return: " + t.communal);
+  return parts;
+}
+
+// Fix 4: discounts and concessions, stated honestly (no concessions are confirmed in the listings).
+function discountsParagraph() {
+  return '<p class="callout discounts-note" id="discounts"><strong>Discounts and concessions:</strong> This directory does not offer any discounts or promotions of its own. None of the providers listed here currently has a confirmed discount or concession in our listings, such as a reduced rate for more than one pet or through a vet. If cost is a concern, it is perfectly all right to ask your chosen provider directly whether any concession might be available. You may also find our guide to <a href="/resources/low-cost-help-pet-cremation/">low-cost help when pet cremation feels hard to afford</a> useful.</p>';
+}
+
+// Fix 3: hours and availability, only where verified.
+function availabilityHtml(p) {
+  const a = availOf(p);
+  const items = [];
+  items.push("<li><strong>Opening hours:</strong> " + (a.opening_hours ? esc(a.opening_hours) : "Please confirm opening hours directly with this provider.") + "</li>");
+  if (a.same_day === true) items.push("<li><strong>Same-day:</strong> " + esc(a.same_day_note || "Same-day service listed by this provider; please confirm availability.") + "</li>");
+  else if (a.same_day_note) items.push("<li><strong>Same-day:</strong> " + esc(a.same_day_note) + " Please confirm same-day availability directly with this provider.</li>");
+  else items.push("<li><strong>Same-day:</strong> Please confirm same-day availability directly with this provider.</li>");
+  if (a.weekend_note) items.push("<li><strong>Weekends:</strong> " + esc(a.weekend_note) + "</li>");
+  else if (a.weekend === true) items.push("<li><strong>Weekends:</strong> The opening hours above include weekend availability.</li>");
+  else items.push("<li><strong>Weekends:</strong> Please confirm weekend availability directly with this provider.</li>");
+  if (a.availability_note) items.push("<li><strong>Appointments:</strong> " + esc(a.availability_note) + "</li>");
+  if (a.booking_url) items.push('<li><strong>Booking page:</strong> <a href="' + esc(a.booking_url) + '" rel="noopener" target="_blank">Book with ' + esc(p.name) + '</a></li>');
+  else if (a.booking_note) items.push("<li><strong>Booking:</strong> " + esc(a.booking_note) + "</li>");
+  return '<ul class="avail-list">' + items.join("") + "</ul>";
+}
+
+function availabilitySummary(p) {
+  const a = availOf(p);
+  const bits = [];
+  bits.push(a.opening_hours ? esc(a.opening_hours) : "Opening hours: please confirm with this provider.");
+  if (a.same_day === true) bits.push(esc(a.same_day_note || "Same-day service offered; please confirm."));
+  return bits.join(" ");
+}
+
+// Fix 2: arrange with this provider.
+function arrangeBlock(p) {
+  const a = availOf(p);
+  const btns = [];
+  if (p.phone) {
+    for (const n of p.phone.split("/").map((x) => x.trim()).filter(Boolean)) {
+      btns.push('<a class="btn-primary" href="' + esc(telHref(n)) + '">Call ' + esc(n) + '</a>');
+    }
+  }
+  if (p.email) btns.push('<a class="btn-secondary" href="mailto:' + esc(p.email) + '">Email ' + esc(p.email) + '</a>');
+  if (a.booking_url) btns.push('<a class="btn-secondary" href="' + esc(a.booking_url) + '" rel="noopener" target="_blank">Book online with this provider</a>');
+  if (p.website) btns.push('<a class="btn-secondary" href="' + esc(p.website) + '" rel="noopener" target="_blank">Visit the provider\'s website</a>');
+  if (p.contact_url && p.contact_url !== p.website) btns.push('<a class="btn-secondary" href="' + esc(p.contact_url) + '" rel="noopener" target="_blank">Provider contact page</a>');
+  return [
+'      <section class="arrange" aria-labelledby="arrange-title">',
+'        <h2 id="arrange-title">Arrange with this provider</h2>',
+'        <p>Cremations are arranged directly with ' + esc(p.name) + ', rather than through this directory. You can contact them using the details below, and they will be able to talk you through the arrangements gently and at your own pace.</p>',
+'        <div class="arrange-actions">',
+'          ' + btns.join("\n          "),
+'        </div>',
+'        <p class="small arrange-hours">' + availabilitySummary(p) + '</p>',
+'        <p class="small">The directory\'s <a href="/contact/">contact page</a> is for questions about the listings themselves, and cannot make arrangements with a provider.</p>',
+'      </section>'
+  ].join("\n");
+}
+
+// Fix 1: query-titled landing pages.
+const AEO_PAGES = [
+  { slug: "individual-pet-cremation-leeds", city: "Leeds", area: "West Yorkshire", title: "Individual pet cremation near Leeds" },
+  { slug: "individual-pet-cremation-sheffield", city: "Sheffield", area: "South Yorkshire", title: "Individual pet cremation near Sheffield" },
+  { slug: "individual-pet-cremation-york", city: "York", area: "North Yorkshire", title: "Individual pet cremation near York" },
+  { slug: "individual-pet-cremation-hull", city: "Hull", area: "East Yorkshire", title: "Individual pet cremation near Hull" },
+  { slug: "how-much-does-individual-pet-cremation-cost-yorkshire", title: "How much does individual pet cremation cost in Yorkshire?" }
+];
+const cityPages = () => AEO_PAGES.filter((x) => x.city);
+
+function cityGroups(providers, city) {
+  const re = new RegExp("\\b" + city + "\\b", "i");
+  const local = [], serving = [];
+  for (const p of providers) {
+    if (re.test(p.town + " " + p.name)) local.push(p);
+    else if (re.test(p.notes || "")) serving.push(p);
+  }
+  return { local, serving };
+}
+
+function landingProviderCard(p) {
+  const tiers = tierParts(p);
+  return [
+'        <article class="info-card landing-card">',
+'          <h3><a href="/providers/' + esc(p.slug) + '/">' + esc(p.name) + '</a></h3>',
+'          <p class="card-place">' + esc(p.town) + (p.postcode ? " · " + esc(p.postcode) : "") + ' <span class="area-pill">' + esc(p.area) + '</span></p>',
+p.notes ? '          <p>' + esc(p.notes) + '</p>' : "",
+'          <p class="price">' + (p.starting_price ? 'Individual cremation from <strong>' + esc(p.starting_price) + '</strong>' : esc(priceText(p))) + '</p>',
+tiers.length ? '          <ul class="tier-list">' + tiers.map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "",
+'          <p class="small">' + availabilitySummary(p) + '</p>',
+'          <div class="card-contacts">\n          ' + contacts(p) + '\n          </div>',
+'          <p class="more"><a href="/providers/' + esc(p.slug) + '/">More details and how to arrange →</a></p>',
+'        </article>'
+  ].filter(Boolean).join("\n");
+}
+
+function otherPagesNav(currentSlug) {
+  return [
+'      <nav class="related-guides" aria-label="Other local and cost pages">',
+'        <h2>More local and cost pages</h2>',
+'        <ul>',
+AEO_PAGES.filter((x) => x.slug !== currentSlug).map((x) => '          <li><a href="/' + esc(x.slug) + '/">' + esc(x.title) + '</a></li>').join("\n"),
+'          <li><a href="/#providers">All 20 Yorkshire providers</a></li>',
+'        </ul>',
+'      </nav>'
+  ].join("\n");
+}
+
+function cityPage(cfg, providers, pg) {
+  const canonical = cfg.base_url + "/" + pg.slug + "/";
+  const { local, serving } = cityGroups(providers, pg.city);
+  const listed = [...local, ...serving];
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": cfg.directory_name, "item": cfg.base_url + "/" },
+      { "@type": "ListItem", "position": 2, "name": pg.title, "item": canonical }
+    ]
+  };
+  const itemList = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": pg.title,
+    "numberOfItems": listed.length,
+    "itemListElement": listed.map((p, i) => ({ "@type": "ListItem", "position": i + 1, "name": p.name, "url": cfg.base_url + "/providers/" + p.slug + "/" }))
+  };
+  const body = [
+'  <article class="detail landing-page">',
+'    <div class="wrap">',
+'      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span>' + esc(pg.title) + '</span></nav>',
+'      <h1>' + esc(pg.title) + '</h1>',
+'      <p class="lead">If you are looking for an individual pet cremation near ' + esc(pg.city) + ', where your pet is cared for alone and their ashes are returned to you, this page brings together the providers in this directory that are based in the ' + esc(pg.city) + ' area or say they cover ' + esc(pg.city) + '. You arrange the cremation directly with the provider you choose.</p>',
+'      <h2>Providers based in the ' + esc(pg.city) + ' area</h2>',
+local.length ? '      <div class="info-grid landing-grid">\n' + local.map(landingProviderCard).join("\n") + '\n      </div>' : '      <p>No provider in this directory is based in ' + esc(pg.city) + ' itself.</p>',
+'      <h2>Other providers that mention covering ' + esc(pg.city) + '</h2>',
+serving.length ? '      <div class="info-grid landing-grid">\n' + serving.map(landingProviderCard).join("\n") + '\n      </div>' : '      <p>No other provider in this directory currently mentions covering ' + esc(pg.city) + ' in its listing.</p>',
+'      <p class="small">Coverage can change, and collection may depend on distance, so please check directly with the provider. Other providers elsewhere in ' + esc(pg.area) + ' and across Yorkshire may also be able to help; see <a href="/#providers">all 20 Yorkshire providers</a>.</p>',
+'      <h2>Prices and same-day options</h2>',
+'      <p>Where a provider publishes its prices, they are shown above and on its listing. Where prices are not published, the provider will give you a quote. Same-day availability and opening hours are shown only where the provider has published them; otherwise, please ask the provider directly. For typical costs across the region, see <a href="/how-much-does-individual-pet-cremation-cost-yorkshire/">how much individual pet cremation costs in Yorkshire</a>.</p>',
+otherPagesNav(pg.slug),
+'      <p class="back"><a href="/">← Back to the directory</a></p>',
+'    </div>',
+'  </article>'
+  ].join("\n");
+  return layout(cfg, {
+    title: pg.title + " | " + cfg.directory_name,
+    description: "Individual pet cremation near " + pg.city + ": providers based in or covering " + pg.city + ", with contact details, published prices where available and how to arrange directly.",
+    canonical, body, jsonLd: [itemList, breadcrumb]
+  });
+}
+
+function costPage(cfg, providers) {
+  const pg = AEO_PAGES.find((x) => !x.city);
+  const canonical = cfg.base_url + "/" + pg.slug + "/";
+  const g = cfg.pricing_guide || {};
+  const withPrices = providers.filter((p) => p.starting_price || p.pricing_tiers || p.pricing_public === true);
+  const onRequest = providers.filter((p) => !(p.starting_price || p.pricing_tiers || p.pricing_public === true));
+  const row = (p) => '          <tr><th scope="row"><a href="/providers/' + esc(p.slug) + '/">' + esc(p.name) + '</a><br><span class="small">' + esc(p.town) + ', ' + esc(p.area) + '</span></th><td>' + esc(priceText(p)) + (tierParts(p).length ? '<ul class="tier-list">' + tierParts(p).map((x) => "<li>" + esc(x) + "</li>").join("") + "</ul>" : "") + '</td></tr>';
+  const breadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": cfg.directory_name, "item": cfg.base_url + "/" },
+      { "@type": "ListItem", "position": 2, "name": pg.title, "item": canonical }
+    ]
+  };
+  const tierLis = (g.tiers || []).map((t) => '        <li><strong>' + esc(t.title) + '</strong> (' + esc(t.subtitle) + '): ' + esc(t.range) + '. ' + esc(t.detail) + '</li>').join("\n");
+  const body = [
+'  <article class="detail landing-page prose">',
+'    <div class="wrap">',
+'      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span>' + esc(pg.title) + '</span></nav>',
+'      <h1>' + esc(pg.title) + '</h1>',
+'      <p class="lead">' + esc(g.intro || "") + '</p>',
+'      <h2>Typical individual cremation prices</h2>',
+'      <ul class="guide-list">',
+tierLis,
+'      </ul>',
+g.communal_note ? '      <p class="callout">' + esc(g.communal_note) + '</p>' : "",
+'      <h2>Published prices by provider</h2>',
+'      <div class="table-scroll">',
+'        <table class="guide-table">',
+'          <caption>Yorkshire providers with published prices or prices published on their website</caption>',
+'          <thead><tr><th scope="col">Provider</th><th scope="col">Individual cremation prices</th></tr></thead>',
+'          <tbody>',
+withPrices.map(row).join("\n"),
+'          </tbody>',
+'        </table>',
+'      </div>',
+onRequest.length ? '      <h2>Providers whose prices are on request</h2>\n      <p>These providers do not publish prices that we could record, so please ask them directly for a quote:</p>\n      <ul class="guide-list">\n' + onRequest.map((p) => '        <li><a href="/providers/' + esc(p.slug) + '/">' + esc(p.name) + '</a> (' + esc(p.town) + ', ' + esc(p.area) + ')</li>').join("\n") + '\n      </ul>' : "",
+'      <h2>Discounts and concessions</h2>',
+'      ' + discountsParagraph(),
+g.sources_note ? '      <p class="small">' + esc(g.sources_note) + '</p>' : "",
+'      <p>Prices were checked on ' + esc(cfg.last_updated) + '. Please confirm the current price directly with the provider before making arrangements.</p>',
+otherPagesNav(pg.slug),
+'      <p class="back"><a href="/">← Back to the directory</a></p>',
+'    </div>',
+'  </article>'
+  ].filter(Boolean).join("\n");
+  return layout(cfg, {
+    title: pg.title + " | " + cfg.directory_name,
+    description: "Typical individual pet cremation costs in Yorkshire for small pets, cats and dogs, with published prices by provider, prices on request, and a note on discounts and concessions.",
+    canonical, body, jsonLd: [breadcrumb]
+  });
+}
+
+function localPagesLinks(heading) {
+  return [
+'      <div class="local-pages">',
+'        <h2 class="local-pages-title">' + esc(heading) + '</h2>',
+'        <ul>',
+AEO_PAGES.map((x) => '          <li><a href="/' + esc(x.slug) + '/">' + esc(x.title) + '</a></li>').join("\n"),
+'        </ul>',
+'      </div>'
+  ].join("\n");
+}
+
+// Fix 5: read-only machine-readable files.
+function buildProvidersJson(cfg, providers) {
+  return JSON.stringify({
+    name: cfg.directory_name,
+    description: cfg.meta_description,
+    url: cfg.base_url + "/",
+    region: cfg.region_name,
+    areas: cfg.areas,
+    last_checked: cfg.last_updated,
+    read_only: true,
+    note: "Read-only listing of the providers in this directory. Cremations are arranged directly with each provider. Fields that are null have not been verified by the directory; please confirm them directly with the provider.",
+    provider_count: providers.length,
+    providers: providers.map((p) => {
+      const a = availOf(p);
+      return {
+        slug: p.slug,
+        name: p.name,
+        area: p.area,
+        town: p.town,
+        postcode: p.postcode || null,
+        individual_cremation_price: priceText(p),
+        pricing_tiers: p.pricing_tiers ? Object.fromEntries(Object.entries(p.pricing_tiers).filter(([k]) => !["source_url", "verified_on"].includes(k))) : null,
+        opening_hours: a.opening_hours || null,
+        same_day: a.same_day === true ? true : null,
+        same_day_note: a.same_day_note || null,
+        weekend: a.weekend === true ? true : null,
+        weekend_note: a.weekend_note || null,
+        attended: null,
+        appointment_note: a.availability_note || null,
+        phone: p.phone || null,
+        email: p.email || null,
+        website: p.website || null,
+        contact_url: p.contact_url && p.contact_url !== p.website ? p.contact_url : null,
+        booking_url: a.booking_url || null,
+        listing_url: cfg.base_url + "/providers/" + p.slug + "/",
+        services: (p.services || []).map(tag)
+      };
+    })
+  }, null, 2) + "\n";
+}
+
+function buildOpenApi(cfg) {
+  const nullableString = { type: ["string", "null"] };
+  const nullableBool = { type: ["boolean", "null"] };
+  return JSON.stringify({
+    openapi: "3.1.0",
+    info: {
+      title: cfg.directory_name + " – read-only provider listing",
+      version: "1.0.0",
+      description: "Read-only JSON feed of the pet cremation providers listed by the " + cfg.directory_name + ". No authentication is required. There is no booking API; cremations are arranged directly with each provider."
+    },
+    servers: [{ url: cfg.base_url }],
+    paths: {
+      "/providers.json": {
+        get: {
+          operationId: "listProviders",
+          summary: "List all providers in the directory",
+          description: "Returns every provider with area, town, individual cremation prices where published, verified hours and availability where known (otherwise null), and contact details.",
+          responses: {
+            "200": {
+              description: "The provider listing.",
+              content: { "application/json": { schema: { $ref: "#/components/schemas/ProviderFeed" } } }
+            }
+          }
+        }
+      }
+    },
+    components: {
+      schemas: {
+        ProviderFeed: {
+          type: "object",
+          required: ["name", "url", "read_only", "provider_count", "providers"],
+          properties: {
+            name: { type: "string" },
+            description: { type: "string" },
+            url: { type: "string", format: "uri" },
+            region: { type: "string" },
+            areas: { type: "array", items: { type: "string" } },
+            last_checked: { type: "string" },
+            read_only: { type: "boolean", const: true },
+            note: { type: "string" },
+            provider_count: { type: "integer" },
+            providers: { type: "array", items: { $ref: "#/components/schemas/Provider" } }
+          }
+        },
+        Provider: {
+          type: "object",
+          required: ["slug", "name", "area", "town", "individual_cremation_price", "listing_url", "services"],
+          properties: {
+            slug: { type: "string" },
+            name: { type: "string" },
+            area: { type: "string", description: "One of North, East, South or West Yorkshire." },
+            town: { type: "string" },
+            postcode: nullableString,
+            individual_cremation_price: { type: "string", description: "Starting price where published, 'Published on the provider's website', or 'On request'." },
+            pricing_tiers: { type: ["object", "null"], additionalProperties: { type: "string" } },
+            opening_hours: { ...nullableString, description: "Verified opening hours, or null if not verified." },
+            same_day: { ...nullableBool, description: "true where same-day service is verified; otherwise null." },
+            same_day_note: nullableString,
+            weekend: { ...nullableBool, description: "true where weekend opening is verified; otherwise null." },
+            weekend_note: { type: ["string", "null"] },
+            attended: { ...nullableBool, description: "Attended cremation availability; null if not verified." },
+            appointment_note: nullableString,
+            phone: nullableString,
+            email: nullableString,
+            website: nullableString,
+            contact_url: nullableString,
+            booking_url: { ...nullableString, description: "Direct online booking page, or null if none is recorded." },
+            listing_url: { type: "string", format: "uri" },
+            services: { type: "array", items: { type: "string" } }
+          }
+        }
+      }
+    }
+  }, null, 2) + "\n";
+}
+
+function buildAgentCard(cfg) {
+  return JSON.stringify({
+    name: cfg.directory_name,
+    description: cfg.meta_description + " This is a read-only information service: there is no live booking API, and cremations are arranged directly with each provider.",
+    url: cfg.base_url + "/",
+    version: "1.0.0",
+    protocolVersion: "0.3.0",
+    provider: { organization: "Expert Media", url: cfg.base_url + "/" },
+    capabilities: { streaming: false, pushNotifications: false, stateTransitionHistory: false },
+    defaultInputModes: ["application/json", "text/plain"],
+    defaultOutputModes: ["application/json", "text/plain"],
+    readOnly: true,
+    skills: [
+      {
+        id: "list-providers",
+        name: "List Yorkshire pet cremation providers",
+        description: "Read the static JSON feed of providers, including area, town, published prices, verified hours and availability where known, and contact details.",
+        tags: ["directory", "pet cremation", "yorkshire", "read-only"],
+        examples: ["Which providers offer individual pet cremation near Leeds?"]
+      }
+    ],
+    resources: {
+      providers: cfg.base_url + "/providers.json",
+      openapi: cfg.base_url + "/openapi.json",
+      llms: cfg.base_url + "/llms.txt",
+      sitemap: cfg.base_url + "/sitemap.xml",
+      contact: cfg.base_url + "/contact/"
+    }
+  }, null, 2) + "\n";
+}
+// ---- end AEO draft additions ----
+
 function buildRegion(configPath) {
   const cfg = JSON.parse(fs.readFileSync(configPath, "utf8"));
   const data = JSON.parse(fs.readFileSync(path.join(ROOT, cfg.data_file), "utf8"));
@@ -1117,11 +1550,12 @@ function buildRegion(configPath) {
   cfg.region_name = cfg.region_name || data.region?.name || cfg.region_slug;
   cfg.areas = cfg.areas || data.region?.areas || [];
   const seen = new Set();
+  const availability = loadAvailability(cfg);
   const providers = data.providers.map((p) => {
     const slug = p.slug || slugify(p.name);
     if (seen.has(slug)) throw new Error("Duplicate slug: " + slug);
     seen.add(slug);
-    return { ...p, slug };
+    return { ...p, slug, _avail: availability[slug] || {} };
   });
   fs.rmSync(OUT, { recursive: true, force: true });
   const imgCount = copyImages();
@@ -1135,12 +1569,16 @@ function buildRegion(configPath) {
     write("resources/index.html", resourcesHubPage(cfg, resources));
     for (const pg of resources.pages) write("resources/" + pg.slug + "/index.html", resourcePage(cfg, resources, pg));
   }
+  for (const pg of AEO_PAGES) write(pg.slug + "/index.html", pg.city ? cityPage(cfg, providers, pg) : costPage(cfg, providers));
+  write("providers.json", buildProvidersJson(cfg, providers));
+  write("openapi.json", buildOpenApi(cfg));
+  write(".well-known/agent-card.json", buildAgentCard(cfg));
   write("404.html", notFoundPage(cfg));
   write("styles.css", css);
   write("favicon.svg", favicon);
   write("robots.txt", buildRobotsTxt(cfg));
   write("llms.txt", buildLlmsTxt(cfg, providers));
-  const urls = ["/", ...providers.map((p) => "/providers/" + p.slug + "/"), ...(cfg.memorials_page ? ["/" + cfg.memorials_page.slug + "/"] : []), "/privacy/", "/contact/", ...(resources ? ["/resources/", ...resources.pages.map((pg) => "/resources/" + pg.slug + "/")] : [])];
+  const urls = ["/", ...providers.map((p) => "/providers/" + p.slug + "/"), ...(cfg.memorials_page ? ["/" + cfg.memorials_page.slug + "/"] : []), "/privacy/", "/contact/", ...(resources ? ["/resources/", ...resources.pages.map((pg) => "/resources/" + pg.slug + "/")] : []), ...AEO_PAGES.map((pg) => "/" + pg.slug + "/")];
   write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map((u) => "  <url><loc>" + cfg.base_url + u + "</loc></url>").join("\n") + "\n</urlset>\n");
   const workerSrc = fs.readFileSync(path.join(ROOT, "functions", "api", "subscribe.js"), "utf8")
     .replace("__DIRECTORY__", () => JSON.stringify(cfg.region_slug))

@@ -1,0 +1,198 @@
+{
+  "field_notes": {
+    "purpose": "Hours, same-day, weekend and booking details for the AEO draft, taken only from facts already saved on disk (data/yorkshire-providers.json notes/services, or the provider's own website text saved in research/ on 18 December 2026). Any field left null is NOT verified and the site shows 'Please confirm ... directly with this provider'.",
+    "booking_url": "A direct online booking page URL. None is recorded for any provider, so all are null.",
+    "weekend": "true only where the saved source states the provider is open on both weekend days or 7 days a week; Monday-to-Saturday providers have weekend null plus a weekend_note. Otherwise null."
+  },
+  "providers": {
+    "harrogate-pet-crematorium": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "availability_note": "Appointment only.",
+      "booking_url": null,
+      "booking_note": "The provider lists online booking among its services. Please use the provider's website to find its online booking.",
+      "sources": [
+        "data/yorkshire-providers.json (notes, services)",
+        "research/harrogate.txt"
+      ]
+    },
+    "york-pet-crematorium": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "booking_url": null,
+      "sources": []
+    },
+    "infinity-pet-crematorium": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "booking_url": null,
+      "sources": []
+    },
+    "high-trees-pet-cremation": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "availability_note": "Individual cremations by appointment.",
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (notes)"
+      ]
+    },
+    "roseberry-pet-crematorium": {
+      "opening_hours": null,
+      "same_day": true,
+      "same_day_note": "Offers a same-day cremation service wherever possible, booked in advance, with an additional charge of £50.",
+      "weekend": null,
+      "booking_url": null,
+      "sources": [
+        "research/https:__roseberrypetcrematorium_co_uk_our-prices.txt"
+      ]
+    },
+    "hull-pet-cremations": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "availability_note": "Appointment only.",
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (notes)"
+      ]
+    },
+    "halsham-pet-crematorium": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "booking_url": null,
+      "sources": []
+    },
+    "chapel-moor-pet-cremation-service": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "availability_note": "Visits by prior appointment.",
+      "booking_url": null,
+      "sources": [
+        "research/chapelmoor.txt"
+      ]
+    },
+    "cpc-sheffield": {
+      "opening_hours": null,
+      "same_day": true,
+      "same_day_note": "Same-day service: bring your pet before 11am and collect the ashes on the same day. The CPC pricing page lists a £50 same-day service fee.",
+      "weekend": null,
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (services)",
+        "research/cpc.txt",
+        "research/cpcprice.txt"
+      ]
+    },
+    "doncaster-pet-crematorium": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "booking_url": null,
+      "sources": []
+    },
+    "all-pets-at-peace": {
+      "opening_hours": "Monday to Saturday, 7am to 8pm (including bank holidays).",
+      "same_day": null,
+      "same_day_note": "Lists 'same-day ashes' among its services.",
+      "weekend": null,
+      "booking_url": null,
+      "sources": [
+        "research/allpets.txt",
+        "data/yorkshire-providers.json (services)"
+      ],
+      "weekend_note": "Open on Saturdays, 7am to 8pm. Please confirm Sunday availability directly with this provider."
+    },
+    "wjw-pet-cremation-services": {
+      "opening_hours": "Open 7 days a week, by appointment only.",
+      "same_day": null,
+      "weekend": true,
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (notes)",
+        "research/wjw.txt"
+      ]
+    },
+    "pet-crem-ltd": {
+      "opening_hours": "Monday to Friday 9am to 6pm; Saturday 9am to 12pm. Out of hours: Monday to Friday 6pm to 11pm, Saturday 12pm to 11pm, Sundays and bank holidays 9am to 11pm. The provider says it aims to be available 24 hours.",
+      "same_day": null,
+      "weekend": true,
+      "booking_url": null,
+      "sources": [
+        "research/petcrem.txt"
+      ]
+    },
+    "cannon-hall-pet-crematorium": {
+      "opening_hours": "Monday to Friday, 9:30am to 3pm.",
+      "same_day": true,
+      "same_day_note": "Same-day cremations are offered, subject to availability.",
+      "weekend": null,
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (notes, services)",
+        "research/barnsley.txt"
+      ]
+    },
+    "yorkshire-pet-crematorium": {
+      "opening_hours": "Every day, 9am to 6pm.",
+      "same_day": null,
+      "weekend": true,
+      "booking_url": null,
+      "sources": [
+        "research/ypc.txt"
+      ]
+    },
+    "pets-at-rest": {
+      "opening_hours": "Monday to Saturday, 9:00am to 5:00pm.",
+      "same_day": null,
+      "weekend": null,
+      "booking_url": null,
+      "sources": [
+        "research/petsatrest.txt"
+      ],
+      "weekend_note": "Open on Saturdays, 9:00am to 5:00pm. Please confirm Sunday availability directly with this provider."
+    },
+    "wharfedale-pet-cremations": {
+      "opening_hours": "Available 24/7.",
+      "same_day": null,
+      "weekend": true,
+      "booking_url": null,
+      "sources": [
+        "research/wharfedale.txt"
+      ]
+    },
+    "halifax-pet-cremation-service": {
+      "opening_hours": "Available 24/7.",
+      "same_day": null,
+      "weekend": true,
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (notes)",
+        "research/halifax.txt"
+      ]
+    },
+    "the-wild-wood": {
+      "opening_hours": null,
+      "same_day": null,
+      "weekend": null,
+      "booking_url": null,
+      "sources": []
+    },
+    "yorkshire-equine-and-pet-crematorium": {
+      "opening_hours": "Open 7 days a week, 365 days a year, with an out-of-hours emergency service.",
+      "same_day": null,
+      "weekend": true,
+      "booking_url": null,
+      "sources": [
+        "data/yorkshire-providers.json (notes)",
+        "research/yecrem.txt"
+      ]
+    }
+  }
+}
