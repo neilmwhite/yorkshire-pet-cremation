@@ -4,17 +4,18 @@
     "slug": "resources",
     "title": "Pet cremation resources and guides",
     "nav_label": "Resources",
-    "meta_description": "Plain-English guides for Yorkshire pet owners: what to do when a pet dies at home, vet-arranged versus direct cremation costs, low-cost help, how to be sure the ashes are your pet's, and burial and scattering rules.",
-    "intro": "Losing a pet is a deeply sad time, and there are often practical decisions to make sooner than you might wish. These guides answer the questions Yorkshire pet owners ask most often, using UK guidance and the details of the crematoria listed in this directory. Start with the guide that fits your situation, or browse the full list of [Yorkshire pet cremation providers](/#providers)."
+    "meta_description": "Calm pet cremation guides: what to do if a dog or cat dies at home, saying goodbye, when ashes are returned, costs, and how to know the ashes are your pet's.",
+    "intro": "Losing a pet is a deeply sad time, and there are often practical decisions to make sooner than you might wish. These guides answer the questions pet owners ask most often, using UK guidance and, where a guide compares local services, the details of the crematoria listed in this directory. Start with the guide that fits your situation, or browse the full list of [Yorkshire pet cremation providers](/#providers).",
+    "seo_title": "Pet cremation guides: costs, ashes and next steps"
   },
   "pages": [
     {
       "slug": "what-to-do-when-your-pet-dies-at-home",
-      "title": "What to do when your pet dies at home",
-      "meta_description": "A calm, practical UK guide to what to do if your pet dies at home overnight or at the weekend: confirming they have passed, keeping them cool, who to call, and arranging collection or drop-off in Yorkshire.",
+      "title": "What to do if your dog or cat dies at home",
+      "meta_description": "What to do if your dog or cat dies at home: confirming they have passed, keeping them cool, who to call, and arranging collection in Yorkshire.",
       "summary": "A calm guide for evenings, overnight or weekends: confirming your pet has passed, keeping them cool and comfortable, and who to call next.",
       "schema": "Article",
-      "lead": "If your pet has died at home, especially in the evening, overnight or at the weekend, it is normal to feel shocked and unsure what to do first. There is usually no need to rush. Take a few minutes with your pet, then work through the steps below when you feel ready.",
+      "lead": "If your dog or cat has died at home, especially in the evening, overnight or at the weekend, it is normal to feel shocked and unsure what to do first. There is usually no need to rush. Take a few minutes with your pet, then work through the steps below when you feel ready.",
       "sections": [
         {
           "heading": "1. Check whether your pet has passed",
@@ -61,7 +62,7 @@
             "The three council-run pet crematoria work differently: [Harrogate](/providers/harrogate-pet-crematorium/) and [Hull](/providers/hull-pet-cremations/) are appointment only, and [Cannon Hall in Barnsley](/providers/cannon-hall-pet-crematorium/) is open Monday to Friday, 9:30am to 3pm, so they may not suit an overnight or weekend call."
           ],
           "after": [
-            "Opening hours and collection areas can change, so always confirm when you phone. If you are too upset to drive, ask a friend or family member to help, or ask about collection."
+            "Opening hours and collection areas can change, so always confirm when you phone. If you are too upset to drive, ask a friend or family member to help, or ask about collection. You can also browse local pages for [pet cremation in Leeds](/individual-pet-cremation-leeds/), [Sheffield](/individual-pet-cremation-sheffield/), [York](/individual-pet-cremation-york/), [Hull](/individual-pet-cremation-hull/) and [Doncaster](/individual-pet-cremation-doncaster/)."
           ]
         },
         {
@@ -69,13 +70,14 @@
           "paragraphs": [
             "When you speak to a crematorium, you will usually be asked your pet's type and approximate weight, your postcode, whether you would like individual cremation (ashes returned) or communal cremation (no ashes returned), and whether you want collection or will bring your pet in.",
             "Across Yorkshire providers, ashes are usually ready within 1 to 5 working days. Some crematoria, such as Cannon Hall, Roseberry, CPC Sheffield and All Pets at Peace, can arrange same-day or attended cremations by appointment.",
-            "If cost is a worry, read [low-cost help when pet cremation feels hard to afford](/resources/low-cost-help-pet-cremation/). To compare prices, see [typical pet cremation costs in Yorkshire](/#pricing)."
+            "If cost is a worry, read [low-cost help when pet cremation is hard to afford](/resources/low-cost-help-pet-cremation/). To compare prices, see [how much dog or cat cremation costs in Yorkshire](/how-much-does-individual-pet-cremation-cost-yorkshire/)."
           ]
         },
         {
           "heading": "6. Looking after yourself",
           "paragraphs": [
-            "Grief for a pet is real, and it can feel very lonely, particularly at night. The Blue Cross Pet Loss Support service is free and confidential, available every day from 8.30am to 8.30pm on 0800 096 6606. Outside those hours, Samaritans can be reached at any time on 116 123."
+            "Grief for a pet is real, and it can feel very lonely, particularly at night. The Blue Cross Pet Loss Support service is free and confidential, available every day from 8.30am to 8.30pm on 0800 096 6606. Outside those hours, Samaritans can be reached at any time on 116 123.",
+            "When you feel ready, you may also find it helpful to read [saying goodbye to your pet](/resources/saying-goodbye-to-your-pet/) and [how and when a pet's ashes are returned](/resources/how-and-when-pet-ashes-are-returned/)."
           ]
         }
       ],
@@ -92,12 +94,77 @@
           "q": "Which Yorkshire crematoria offer out-of-hours help?",
           "a": "In this directory, Halifax Pet Cremation Service states it is available 24/7, and Yorkshire Equine & Pet Crematorium lists an out-of-hours emergency service and is open 7 days. Pet-Crem Ltd states it charges no out-of-hours call-out fees. Always confirm availability when you phone."
         }
+      ],
+      "seo_title": "What to do if your dog or cat dies at home"
+    },
+    {
+      "slug": "saying-goodbye-to-your-pet",
+      "title": "Saying goodbye to your pet",
+      "seo_title": "Saying goodbye to your pet: seeing them and keepsakes",
+      "meta_description": "Saying goodbye to a pet: seeing them afterwards, farewell rooms, attending a cremation, and arranging paw prints or fur clippings beforehand.",
+      "summary": "Seeing your pet, farewell rooms, attending a cremation, and arranging keepsakes such as paw prints or fur clippings beforehand.",
+      "schema": "Article",
+      "lead": "Saying goodbye to a pet is deeply personal. Some people wish to see their pet, spend quiet time in a farewell room, attend the cremation, or keep a paw print or fur clipping. Others prefer a simpler goodbye. There is no right way, and it is all right to ask what is possible before any arrangements are made.",
+      "sections": [
+        {
+          "heading": "Seeing your pet",
+          "paragraphs": [
+            "Many people find it comforting to see their pet after they have died, whether at home, at a veterinary practice, or later at a crematorium. Others find this too difficult, and that is equally understandable.",
+            "If you would like to see your pet, ask as early as you can. A practice or crematorium can usually tell you whether this is possible, when it could happen, and whether you would have privacy. If your pet is being cared for elsewhere, ask how they will be kept comfortable until you arrive.",
+            "You do not have to decide immediately. If you are unsure, you can ask for a little time and then say what feels right for you."
+          ]
+        },
+        {
+          "heading": "Farewell rooms and quiet time",
+          "paragraphs": [
+            "Some crematoria have a farewell room, goodbye room or chapel of rest where you can sit with your pet before the cremation. These spaces are usually offered by appointment, so that you can have privacy.",
+            "If a quiet room matters to you, ask whether one is available, how long you may stay, and whether you need to bring your pet yourself. If you cannot travel, ask whether a home collection can still leave time for a private goodbye at home first."
+          ]
+        },
+        {
+          "heading": "Attending the cremation",
+          "paragraphs": [
+            "Some providers can arrange for you to attend or wait while your pet is cremated, sometimes on the same day and sometimes for an extra fee. This is not offered everywhere, and it is not something you have to do.",
+            "If attending would help you, ask whether it is possible, what you would see, how long it may take, and whether children or other family members can be with you. If you would rather not attend, you can still ask to be told when the cremation has taken place."
+          ]
+        },
+        {
+          "heading": "Keepsakes such as paw prints or fur clippings",
+          "paragraphs": [
+            "Keepsakes are easiest to arrange before the cremation. A paw print, a small fur clipping, or a lock of hair can be a gentle reminder later, when the first days have passed.",
+            "Ask beforehand whether the provider can take a paw print or clipping, whether there is a charge, and when it would be returned. If your pet is still at home or at a veterinary practice, you may also be able to take a clipping yourself, if that feels right.",
+            "There is no need to decide about an urn or a permanent memorial on the day. Many families wait until the ashes are home. See our guide to [popular pet urns and memorials](/most-popular-pet-urns/) if you would like to look quietly later."
+          ]
+        },
+        {
+          "heading": "Questions you may wish to ask",
+          "list": [
+            "Can I see my pet, and when would that be possible?",
+            "Is there a farewell room or quiet space, and do I need an appointment?",
+            "Can I attend or wait during the cremation?",
+            "Can a paw print or fur clipping be taken, and is there a charge?",
+            "If I am not ready to decide today, can we confirm these wishes later?"
+          ],
+          "after": [
+            "If you are arranging care after a death at home, start with [what to do if your dog or cat dies at home](/resources/what-to-do-when-your-pet-dies-at-home/). For practical questions about the ashes themselves, see [how and when a pet's ashes are returned](/resources/how-and-when-pet-ashes-are-returned/) and [how to know your pet's ashes are really theirs](/resources/how-to-know-pet-ashes-are-yours/). You can also compare providers in the [Yorkshire pet cremation directory](/#providers)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Do I have to see my pet or attend the cremation?",
+          "a": "No. Seeing your pet, using a farewell room or attending a cremation is a personal choice. It is all right to ask what is possible, and equally all right to decline."
+        },
+        {
+          "q": "When should I ask about a paw print or fur clipping?",
+          "a": "Ask before the cremation, while a keepsake can still be taken. Confirm whether there is a charge and when it would be returned with, or separately from, the ashes."
+        }
       ]
     },
     {
       "slug": "vet-arranged-vs-booking-direct-pet-cremation",
-      "title": "Vet-arranged versus booking direct: cost comparison",
-      "meta_description": "Compare vet-arranged pet cremation with booking a Yorkshire crematorium directly: why you can choose, when the vet route makes sense, when booking direct may save money, published Yorkshire prices and what to ask.",
+      "title": "Vet-arranged or direct pet cremation: costs",
+      "meta_description": "Compare vet-arranged pet cremation with booking a Yorkshire crematorium directly: when each route makes sense, published local prices, and what to ask.",
       "summary": "How vet-arranged and direct cremation compare on cost and choice, with published prices from Yorkshire council and private crematoria.",
       "schema": "Article",
       "lead": "When a pet dies, many people simply accept the cremation their vet arranges. That can be the easiest route, but it is not the only one. You are free to contact a pet crematorium yourself, and comparing the two can affect both the cost and the choices you have.",
@@ -241,12 +308,13 @@
             "How long until the ashes are ready, and how are they returned?"
           ]
         }
-      ]
+      ],
+      "seo_title": "Vet-arranged or direct pet cremation: costs"
     },
     {
       "slug": "low-cost-help-pet-cremation",
-      "title": "Low-cost help when pet cremation feels hard to afford",
-      "meta_description": "Practical, compassionate UK options when pet cremation costs feel too much: the lowest published Yorkshire prices, communal cremation, lawful home burial, pet insurance and honest advice about charity support.",
+      "title": "Low-cost help when pet cremation is hard to afford",
+      "meta_description": "Compassionate UK options when pet cremation costs feel too much: lower published Yorkshire prices, communal cremation, lawful home burial and insurance checks.",
       "summary": "Compassionate, practical options when cost is a worry, including the lowest published Yorkshire prices, communal cremation and home burial.",
       "schema": "Article",
       "lead": "Worrying about money at the same time as losing a pet can feel overwhelming, and there is no shame in looking for a lower-cost option. There are several legitimate ways to say goodbye with care without paying for the most expensive service.",
@@ -299,13 +367,14 @@
             "In short, charity support is means-tested or eligibility-based and is unlikely to pay for private individual cremation, but communal cremation, council crematoria and, where allowed, home burial can all keep costs down."
           ]
         }
-      ]
+      ],
+      "seo_title": "Low-cost help when pet cremation is hard to afford"
     },
     {
       "slug": "how-to-know-pet-ashes-are-yours",
-      "title": "How to know the ashes are genuinely your pet's",
-      "meta_description": "Answers to the biggest trust worry about pet cremation: how individual cremation differs from communal or partitioned cremation, what APPCC membership means, and the identification questions to ask a Yorkshire crematorium before booking.",
-      "summary": "The biggest trust worry answered: individual versus communal cremation, what APPCC membership means, and the tracking questions to ask before booking.",
+      "title": "How to know your pet's ashes are really theirs",
+      "meta_description": "How to know pet ashes belong to your dog or cat: individual versus communal cremation, identification questions, and what to ask if a vet arranges care.",
+      "summary": "The biggest trust worry answered: individual versus communal cremation, identification questions, and what to ask if a vet arranges the cremation.",
       "schema": "FAQPage",
       "lead": "Many people worry quietly about whether the ashes they receive really belong to their own pet. It is a fair question to ask. A reputable crematorium will be happy to explain exactly how it keeps each pet identified, and asking before you book is the best way to feel confident.",
       "faqs": [
@@ -338,19 +407,92 @@
           "a": "Often, yes. Several Yorkshire crematoria have a farewell room, goodbye room or chapel of rest, and some, such as Cannon Hall, Roseberry, CPC Sheffield and All Pets at Peace, can arrange same-day or attended cremations by appointment, sometimes for an extra fee. WJW Pet Cremation Services in Rotherham asks owners to bring their pet themselves by appointment. Bringing your pet in directly means you hand them over in person."
         },
         {
-          "q": "What do real pet ashes look like, and how much should there be?",
-          "a": "Pet ashes are usually a fine, pale grey powder, sometimes with small fragments. The amount depends mainly on your pet's size and bone structure, so there is no single correct weight. If the amount or appearance seems very different from what you expected, contact the crematorium and ask them to explain their process and records."
+          "q": "What do dog or cat ashes look like?",
+          "a": "A dog's or cat's ashes are usually a fine, pale grey powder, sometimes with a few small fragments. The amount depends mainly on size and bone structure, so there is no single correct weight. If the appearance or amount feels very different from what you expected, it is all right to contact whoever arranged the cremation and ask them to explain their process and records."
         },
         {
           "q": "Does a cremation certificate prove the ashes are my pet's?",
           "a": "A cremation certificate records that your pet was cremated, but on its own it cannot prove the ashes are theirs. The more important reassurance is the crematorium's identification process from arrival to return, so ask how tags or records are kept with your pet throughout."
+        },
+        {
+          "q": "What should I ask if my vet is arranging the cremation?",
+          "a": "If your veterinary practice is arranging the cremation, it is reasonable to ask for the arrangements in writing. Useful questions include: Will the cremation be individual or communal? Which provider will care for my pet? How will my pet be identified from the practice through to the return of the ashes? How and when will the ashes be returned, and will they come back to me or to the practice? You can also ask for the cremation cost to be shown separately from any treatment fee. See [vet-arranged versus booking direct](/resources/vet-arranged-vs-booking-direct-pet-cremation/) and [how and when a pet's ashes are returned](/resources/how-and-when-pet-ashes-are-returned/)."
+        }
+      ],
+      "seo_title": "How to know your pet's ashes are really theirs"
+    },
+    {
+      "slug": "how-and-when-pet-ashes-are-returned",
+      "title": "How and when a pet's ashes are returned",
+      "seo_title": "How and when a pet's ashes are returned",
+      "meta_description": "How and when a pet's ashes are returned: typical timing, collecting them yourself or by courier or post, and who to contact if they are delayed.",
+      "summary": "Typical timing, collecting ashes yourself or receiving them by courier or post, confirming the method beforehand, and who to contact if they are delayed.",
+      "schema": "Article",
+      "lead": "After a cremation, many people want to know when their pet's ashes will come home, and how they will be returned. Timing and arrangements vary, so it helps to confirm the plan before the cremation takes place, while you can still ask questions calmly.",
+      "sections": [
+        {
+          "heading": "How long ashes usually take",
+          "paragraphs": [
+            "There is no single timetable. After an individual cremation, ashes are left to cool and then carefully prepared. Across many providers, they are often ready within a few working days. Some can arrange a same-day return by appointment, sometimes for an extra fee.",
+            "Ask for the expected timing when you book, and whether weekends or busy periods may add a day or two. If a veterinary practice is arranging the cremation, ask the practice as well as the crematorium, because the ashes may come back through the practice first."
+          ]
+        },
+        {
+          "heading": "Collecting the ashes yourself",
+          "paragraphs": [
+            "Many families prefer to collect their pet's ashes in person. This can feel more direct, and it gives you a chance to ask any remaining questions.",
+            "Ask when the ashes will be ready, whether you need an appointment, what identification you should bring, and what the ashes will be returned in, such as a scatter tube, pouch or box. If someone else will collect them for you, ask whether the provider needs that person's name in advance."
+          ]
+        },
+        {
+          "heading": "Receiving ashes by courier, post, or through a vet",
+          "paragraphs": [
+            "Some providers can return ashes to your home by courier or post, or send them back through the veterinary practice that cared for your pet. Delivery can be helpful if you cannot travel, but it is worth confirming the details beforehand.",
+            "Ask how the ashes will be packed, whether a signature is needed, which address will be used, and what happens if nobody is home. If the ashes will go to a veterinary practice, ask when you can collect them from there, and who to phone if they have not arrived."
+          ]
+        },
+        {
+          "heading": "Confirm the preferred method beforehand",
+          "paragraphs": [
+            "The simplest way to avoid worry later is to confirm the return method when the cremation is arranged. Say whether you wish to collect the ashes yourself, receive them at home, or collect them from a veterinary practice, and ask for that choice to be noted.",
+            "It can help to write down the expected date, the agreed method, and the name of the person or place you spoke to. If your wishes change, phone and confirm the new arrangement."
+          ]
+        },
+        {
+          "heading": "If the ashes are delayed",
+          "paragraphs": [
+            "If the ashes have not arrived when you expected, contact the crematorium first if you booked directly, or the veterinary practice if they arranged the cremation. Ask for an update, a revised date, and confirmation of how the ashes will be returned.",
+            "Keep any paperwork, receipt or reference you were given. If a courier delivery was arranged, ask for the tracking details. A delay can be unsettling, and it is reasonable to ask for a clear explanation."
+          ]
+        },
+        {
+          "heading": "Questions you may wish to ask",
+          "list": [
+            "When do you expect the ashes to be ready?",
+            "Can I collect them myself, or can they be returned by courier, post, or through my vet?",
+            "What will the ashes be returned in?",
+            "Who should I contact if they are later than expected?"
+          ],
+          "after": [
+            "If you would like reassurance about identification, read [how to know your pet's ashes are really theirs](/resources/how-to-know-pet-ashes-are-yours/). For typical local costs, see [how much dog or cat cremation costs in Yorkshire](/how-much-does-individual-pet-cremation-cost-yorkshire/). You can also compare providers in the [Yorkshire pet cremation directory](/#providers)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Should I collect my pet's ashes or have them delivered?",
+          "a": "Either can be right. Collecting in person can feel more direct. Delivery by courier or post, or return through a veterinary practice, can help if you cannot travel. Confirm the method when you book, including the address and whether a signature is needed."
+        },
+        {
+          "q": "Who should I contact if the ashes are delayed?",
+          "a": "Contact the crematorium if you arranged the cremation directly, or the veterinary practice if they made the arrangements. Ask for an update and a revised date, and keep any reference or tracking details you were given."
         }
       ]
     },
     {
       "slug": "burying-pet-rented-council-property-scattering-ashes",
-      "title": "Rules on burying a pet in a rented or council property and where ashes can be scattered",
-      "meta_description": "Plain-English UK guidance on burying a pet when you rent or live in a council or housing association home, garden burial rules if you own your home, and where pet ashes can be scattered.",
+      "title": "Burying a pet if you rent, and scattering ashes",
+      "meta_description": "UK rules on burying a pet if you rent or live in council housing, garden burial if you own your home, and where pet ashes can be scattered.",
       "summary": "UK rules on home burial when you rent or live in council housing, and the more flexible options for scattering pet ashes.",
       "schema": "FAQPage",
       "lead": "If you would like your pet to rest somewhere close to home, the rules depend on whether you want to bury your pet or scatter their ashes, and on who owns the land. Burial can be more restricted, while scattering ashes is often more flexible.",
@@ -397,7 +539,8 @@
           "label": "Environment Agency: Scattering or burying pet ash at a pet cemetery, RPS 310 (GOV.UK)",
           "url": "https://www.gov.uk/government/publications/scattering-or-burying-pet-ash-at-a-pet-cemetery-rps-310"
         }
-      ]
+      ],
+      "seo_title": "Burying a pet if you rent, and scattering ashes"
     }
   ]
 }

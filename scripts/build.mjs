@@ -471,7 +471,7 @@ townsSection(cfg),
 '',
 '  <section class="band" id="local-pages" aria-label="Local and cost pages">',
 '    <div class="wrap">',
-localPagesLinks("Pet cremation near Leeds, Sheffield, York and Hull, and Yorkshire costs"),
+localPagesLinks("Pet cremation in Leeds, Sheffield, York, Hull and Doncaster, and Yorkshire costs"),
 '    </div>',
 '  </section>',
 '',
@@ -482,7 +482,7 @@ emailBox(cfg),
 filterScript,
 '',
 signupScript].filter(Boolean).join("\n");
-  return layout(cfg, { title: cfg.directory_name + " | " + cfg.hero_title, description: cfg.meta_description, canonical: cfg.base_url + "/", body, jsonLd });
+  return layout(cfg, { title: cfg.seo_title || (cfg.directory_name + " | " + cfg.hero_title), description: cfg.meta_description, canonical: cfg.base_url + "/", body, jsonLd });
 }
 
 function providerPage(cfg, p) {
@@ -554,12 +554,13 @@ arrangeBlock(p),
 '      ' + contacts(p),
 '      </div>',
 '      <p class="small">Details checked on ' + esc(cfg.last_updated) + ' from the provider\'s public information. Please confirm services and prices directly with the provider.</p>',
+providerCityLinks(p),
 '      <p class="back"><a href="/#' + esc(p.slug) + '">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].join("\n");
   return layout(cfg, {
-    title: p.name + ", " + p.town + " | " + cfg.directory_name,
-    description: p.name + " in " + p.town + ", " + p.area + ": services, contact details and prices where published.",
+    title: p.seo_title || (p.name + ", " + p.town),
+    description: p.meta_description || (p.name + " in " + p.town + ", " + p.area + ": services, contact details and prices where published."),
     canonical,
     body,
     jsonLd: [localBiz, breadcrumb],
@@ -656,7 +657,7 @@ generic ? '      <div class="callout"><p>' + esc(pg.browse_text || "") + '</p><p
 '      <p class="back"><a href="/#memorials">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].filter(Boolean).join("\n");
-  return layout(cfg, { title: pg.title + " | " + cfg.directory_name, description: pg.meta_description, canonical, body, jsonLd: [breadcrumb] });
+  return layout(cfg, { title: pg.seo_title || pg.title, description: pg.meta_description, canonical, body, jsonLd: [breadcrumb] });
 }
 
 const contactScript = [
@@ -818,10 +819,10 @@ function resourcePage(cfg, res, pg) {
     jsonLd.push({
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": pg.title,
+      "headline": pg.seo_title || pg.title,
       "description": pg.meta_description,
       "inLanguage": "en-GB",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-28",
       "mainEntityOfPage": canonical,
       "author": { "@type": "Organization", "name": "Expert Media" },
       "publisher": { "@type": "Organization", "name": "Expert Media" }
@@ -842,7 +843,7 @@ isFaq ? renderFaqs(pg.faqs || [], true) : (pg.sections || []).map(renderSection)
 relatedGuides(res, pg.slug),
 '    </div>',
 '  </article>'].filter(Boolean).join("\n");
-  return layout(cfg, { title: pg.title + " | " + cfg.directory_name, description: pg.meta_description, canonical, body, jsonLd });
+  return layout(cfg, { title: pg.seo_title || pg.title, description: pg.meta_description, canonical, body, jsonLd });
 }
 
 function resourcesHubPage(cfg, res) {
@@ -873,7 +874,7 @@ localPagesLinks("Local and cost pages"),
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].join("\n");
-  return layout(cfg, { title: hub.title + " | " + cfg.directory_name, description: hub.meta_description, canonical, body, jsonLd: [itemList, resourceBreadcrumb(cfg, [{ name: hub.nav_label || "Resources", path: "/resources/" }])] });
+  return layout(cfg, { title: hub.seo_title || hub.title, description: hub.meta_description, canonical, body, jsonLd: [itemList, resourceBreadcrumb(cfg, [{ name: hub.nav_label || "Resources", path: "/resources/" }])] });
 }
 // ---- end Resources section ----
 
@@ -1252,11 +1253,12 @@ function arrangeBlock(p) {
 
 // Fix 1: query-titled landing pages.
 const AEO_PAGES = [
-  { slug: "individual-pet-cremation-leeds", city: "Leeds", area: "West Yorkshire", title: "Individual pet cremation near Leeds" },
-  { slug: "individual-pet-cremation-sheffield", city: "Sheffield", area: "South Yorkshire", title: "Individual pet cremation near Sheffield" },
-  { slug: "individual-pet-cremation-york", city: "York", area: "North Yorkshire", title: "Individual pet cremation near York" },
-  { slug: "individual-pet-cremation-hull", city: "Hull", area: "East Yorkshire", title: "Individual pet cremation near Hull" },
-  { slug: "how-much-does-individual-pet-cremation-cost-yorkshire", title: "How much does individual pet cremation cost in Yorkshire?" }
+  { slug: "individual-pet-cremation-leeds", city: "Leeds", area: "West Yorkshire", title: "Pet cremation in Leeds: local providers and prices", heading: "Pet cremation in Leeds" },
+  { slug: "individual-pet-cremation-sheffield", city: "Sheffield", area: "South Yorkshire", title: "Pet cremation in Sheffield: local providers and prices", heading: "Pet cremation in Sheffield" },
+  { slug: "individual-pet-cremation-york", city: "York", area: "North Yorkshire", title: "Pet cremation in York: local providers and prices", heading: "Pet cremation in York" },
+  { slug: "individual-pet-cremation-hull", city: "Hull", area: "East Yorkshire", title: "Pet cremation in Hull: local providers and prices", heading: "Pet cremation in Hull" },
+  { slug: "individual-pet-cremation-doncaster", city: "Doncaster", area: "South Yorkshire", title: "Pet cremation in Doncaster: local providers and prices", heading: "Pet cremation in Doncaster" },
+  { slug: "how-much-does-individual-pet-cremation-cost-yorkshire", title: "How much does dog or cat cremation cost? Yorkshire prices", heading: "How much does dog or cat cremation cost in Yorkshire?" }
 ];
 const cityPages = () => AEO_PAGES.filter((x) => x.city);
 
@@ -1298,6 +1300,22 @@ AEO_PAGES.filter((x) => x.slug !== currentSlug).map((x) => '          <li><a hre
   ].join("\n");
 }
 
+function providerCityLinks(p) {
+  const matches = cityPages().filter((pg) => {
+    const { local, serving } = cityGroups([p], pg.city);
+    return local.length + serving.length > 0;
+  });
+  if (!matches.length) return "";
+  return [
+'      <nav class="related-guides" aria-label="Local pet cremation pages">',
+'        <h2>Local pet cremation pages</h2>',
+'        <ul>',
+matches.map((pg) => '          <li><a href="/' + esc(pg.slug) + '/">' + esc(pg.title) + '</a></li>').join("\n"),
+'        </ul>',
+'      </nav>'
+  ].join("\n");
+}
+
 function cityPage(cfg, providers, pg) {
   const canonical = cfg.base_url + "/" + pg.slug + "/";
   const { local, serving } = cityGroups(providers, pg.city);
@@ -1321,23 +1339,23 @@ function cityPage(cfg, providers, pg) {
 '  <article class="detail landing-page">',
 '    <div class="wrap">',
 '      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span>' + esc(pg.title) + '</span></nav>',
-'      <h1>' + esc(pg.title) + '</h1>',
-'      <p class="lead">If you are looking for an individual pet cremation near ' + esc(pg.city) + ', where your pet is cared for alone and their ashes are returned to you, this page brings together the providers in this directory that are based in the ' + esc(pg.city) + ' area or say they cover ' + esc(pg.city) + '. You arrange the cremation directly with the provider you choose.</p>',
+'      <h1>' + esc(pg.heading || pg.title) + '</h1>',
+'      <p class="lead">If you are looking for pet cremation in ' + esc(pg.city) + ', including an individual cremation where your pet is cared for alone and their ashes are returned to you, this page brings together the providers in this directory that are based in the ' + esc(pg.city) + ' area or say they cover ' + esc(pg.city) + '. You arrange the cremation directly with the provider you choose.</p>',
 '      <h2>Providers based in the ' + esc(pg.city) + ' area</h2>',
 local.length ? '      <div class="info-grid landing-grid">\n' + local.map(landingProviderCard).join("\n") + '\n      </div>' : '      <p>No provider in this directory is based in ' + esc(pg.city) + ' itself.</p>',
 '      <h2>Other providers that mention covering ' + esc(pg.city) + '</h2>',
 serving.length ? '      <div class="info-grid landing-grid">\n' + serving.map(landingProviderCard).join("\n") + '\n      </div>' : '      <p>No other provider in this directory currently mentions covering ' + esc(pg.city) + ' in its listing.</p>',
 '      <p class="small">Coverage can change, and collection may depend on distance, so please check directly with the provider. Other providers elsewhere in ' + esc(pg.area) + ' and across Yorkshire may also be able to help; see <a href="/#providers">all 20 Yorkshire providers</a>.</p>',
 '      <h2>Prices and same-day options</h2>',
-'      <p>Where a provider publishes its prices, they are shown above and on its listing. Where prices are not published, the provider will give you a quote. Same-day availability and opening hours are shown only where the provider has published them; otherwise, please ask the provider directly. For typical costs across the region, see <a href="/how-much-does-individual-pet-cremation-cost-yorkshire/">how much individual pet cremation costs in Yorkshire</a>.</p>',
+'      <p>Where a provider publishes its prices, they are shown above and on its listing. Where prices are not published, the provider will give you a quote. Same-day availability and opening hours are shown only where the provider has published them; otherwise, please ask the provider directly. For typical costs across the region, see <a href="/how-much-does-individual-pet-cremation-cost-yorkshire/">how much dog or cat cremation costs in Yorkshire</a>. If you are arranging care after a loss, you may also find <a href="/resources/what-to-do-when-your-pet-dies-at-home/">what to do if your dog or cat dies at home</a> and <a href="/resources/how-and-when-pet-ashes-are-returned/">how and when a pet\'s ashes are returned</a> helpful.</p>',
 otherPagesNav(pg.slug),
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'
   ].join("\n");
   return layout(cfg, {
-    title: pg.title + " | " + cfg.directory_name,
-    description: "Individual pet cremation near " + pg.city + ": providers based in or covering " + pg.city + ", with contact details, published prices where available and how to arrange directly.",
+    title: pg.title,
+    description: "Pet cremation in " + pg.city + ": local providers based in or covering " + pg.city + ", with contact details, published prices where available and how to arrange directly.",
     canonical, body, jsonLd: [itemList, breadcrumb]
   });
 }
@@ -1362,7 +1380,7 @@ function costPage(cfg, providers) {
 '  <article class="detail landing-page prose">',
 '    <div class="wrap">',
 '      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> › <span>' + esc(pg.title) + '</span></nav>',
-'      <h1>' + esc(pg.title) + '</h1>',
+'      <h1>' + esc(pg.heading || pg.title) + '</h1>',
 '      <p class="lead">' + esc(g.intro || "") + '</p>',
 '      <h2>Typical individual cremation prices</h2>',
 '      <ul class="guide-list">',
@@ -1390,8 +1408,8 @@ otherPagesNav(pg.slug),
 '  </article>'
   ].filter(Boolean).join("\n");
   return layout(cfg, {
-    title: pg.title + " | " + cfg.directory_name,
-    description: "Typical individual pet cremation costs in Yorkshire for small pets, cats and dogs, with published prices by provider, prices on request, and a note on discounts and concessions.",
+    title: pg.title,
+    description: "How much dog or cat cremation costs in Yorkshire: typical individual prices for small pets, cats and dogs, published provider prices, and a note on discounts.",
     canonical, body, jsonLd: [breadcrumb]
   });
 }
