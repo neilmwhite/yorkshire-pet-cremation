@@ -4,14 +4,16 @@
 // Output: site/  (plain HTML + one CSS file + compressed WebP images; no trackers, no cookies)
 import fs from "node:fs";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { applyFacts, computeFacts, formatUkDate, loadPageDates, pageModified, pageRecord, slugify as accuracySlugify } from "./accuracy.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "site");
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const jsonLdScript = (obj) => '<script type="application/ld+json">' + JSON.stringify(obj).replace(/</g, "\\u003c") + '</script>';
-const slugify = (s) => s.toLowerCase().replace(/&/g, " and ").replace(/\(.*?\)/g, " ").normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const slugify = accuracySlugify;
 const telHref = (p) => "tel:" + p.replace(/[^\d+]/g, "");
 const hasIndividual = (p) => (p.services || []).some((s) => /individual/i.test(s));
 const tag = (s) => s.charAt(0).toUpperCase() + s.slice(1);
@@ -48,7 +50,31 @@ function analyticsSnippet(cfg) {
   return "<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='" + JSON.stringify({ token }) + "'></script>";
 }
 
-function layout(cfg, { title, description, canonical, body, jsonLd = [] }) {
+function modifiedOf(cfg, urlPath) {
+  return pageModified(cfg._dates, urlPath);
+}
+
+function ukModified(cfg, urlPath) {
+  return formatUkDate(modifiedOf(cfg, urlPath));
+}
+
+function pageUpdatedHtml(cfg, urlPath, label = "Page updated") {
+  return '<p class="small">' + esc(label) + " " + esc(ukModified(cfg, urlPath)) + ".</p>";
+}
+
+function webPageLd(cfg, canonical, name, urlPath) {
+  const rec = pageRecord(cfg._dates, urlPath);
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name,
+    url: canonical,
+    datePublished: rec.published,
+    dateModified: rec.modified
+  };
+}
+
+function layout(cfg, { title, description, canonical, body, jsonLd = [], modified = "" }) {
   const ldHtml = jsonLd.map(jsonLdScript).join("\n");
   return '<!doctype html>\n' + [
 '<html lang="en-GB">',
@@ -62,6 +88,7 @@ function layout(cfg, { title, description, canonical, body, jsonLd = [] }) {
 '<meta property="og:description" content="' + esc(description) + '">',
 '<meta property="og:type" content="website">',
 '<meta property="og:url" content="' + esc(canonical) + '">',
+modified ? '<meta property="article:modified_time" content="' + esc(modified) + '">' : "",
 '<meta name="theme-color" content="#f7f4ef">',
 '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
 '<link rel="stylesheet" href="/styles.css">',
@@ -397,7 +424,8 @@ function indexPage(cfg, providers, credits) {
       "@type": "WebSite",
       "name": cfg.directory_name,
       "url": cfg.base_url + "/",
-      "description": cfg.meta_description
+      "description": cfg.meta_description,
+      "dateModified": modifiedOf(cfg, "/")
     },
     {
       "@context": "https://schema.org",
@@ -434,7 +462,7 @@ function indexPage(cfg, providers, credits) {
 '          <a class="btn-primary" href="#providers">Browse ' + providers.length + ' providers</a>',
 '          <a class="btn-secondary" href="#pricing">Typical Yorkshire costs</a>',
 '        </div>',
-'        <p class="hero-meta">' + providers.length + ' providers listed across ' + esc(areaList) + '. Last checked ' + esc(cfg.last_updated) + '.</p>',
+'        <p class="hero-meta">' + providers.length + ' providers listed across ' + esc(areaList) + '. Last checked ' + esc(cfg.last_updated) + '. Page updated ' + esc(ukModified(cfg, "/")) + '.</p>',
 trustHtml,
 '      </div>',
 heroMedia,
@@ -482,7 +510,8 @@ emailBox(cfg),
 filterScript,
 '',
 signupScript].filter(Boolean).join("\n");
-  return layout(cfg, { title: cfg.seo_title || (cfg.directory_name + " | " + cfg.hero_title), description: cfg.meta_description, canonical: cfg.base_url + "/", body, jsonLd });
+  jsonLd.push(webPageLd(cfg, cfg.base_url + "/", cfg.seo_title || cfg.directory_name, "/"));
+  return layout(cfg, { title: cfg.seo_title || (cfg.directory_name + " | " + cfg.hero_title), description: cfg.meta_description, canonical: cfg.base_url + "/", body, jsonLd, modified: modifiedOf(cfg, "/") });
 }
 
 function providerPage(cfg, p) {
@@ -553,7 +582,8 @@ arrangeBlock(p),
 '      <div class="card-contacts">',
 '      ' + contacts(p),
 '      </div>',
-'      <p class="small">Details checked on ' + esc(cfg.last_updated) + ' from the provider\'s public information. Please confirm services and prices directly with the provider.</p>',
+'      <p class="small">Details checked on ' + esc(formatUkDate(p.verified_on || cfg._dates.listings_checked)) + ' from the provider\'s public information. Please confirm services and prices directly with the provider.</p>',
+'      ' + pageUpdatedHtml(cfg, "/providers/" + p.slug + "/"),
 providerCityLinks(p),
 '      <p class="back"><a href="/#' + esc(p.slug) + '">← Back to the directory</a></p>',
 '    </div>',
@@ -563,7 +593,8 @@ providerCityLinks(p),
     description: p.meta_description || (p.name + " in " + p.town + ", " + p.area + ": services, contact details and prices where published."),
     canonical,
     body,
-    jsonLd: [localBiz, breadcrumb],
+    jsonLd: [localBiz, breadcrumb, webPageLd(cfg, canonical, p.seo_title || p.name, "/providers/" + p.slug + "/")],
+    modified: modifiedOf(cfg, "/providers/" + p.slug + "/"),
   });
 }
 
@@ -654,10 +685,11 @@ cats,
 '      </div>',
 generic ? '      <div class="callout"><p>' + esc(pg.browse_text || "") + '</p><p>' + affLink(generic) + '</p></div>' : "",
 '      <p class="small">' + esc(m.disclosure || "") + '</p>',
+'      ' + pageUpdatedHtml(cfg, "/" + pg.slug + "/"),
 '      <p class="back"><a href="/#memorials">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].filter(Boolean).join("\n");
-  return layout(cfg, { title: pg.seo_title || pg.title, description: pg.meta_description, canonical, body, jsonLd: [breadcrumb] });
+  return layout(cfg, { title: pg.seo_title || pg.title, description: pg.meta_description, canonical, body, jsonLd: [breadcrumb, webPageLd(cfg, canonical, pg.seo_title || pg.title, "/" + pg.slug + "/")], modified: modifiedOf(cfg, "/" + pg.slug + "/") });
 }
 
 const contactScript = [
@@ -815,6 +847,7 @@ function resourcePage(cfg, res, pg) {
   const jsonLd = [];
   if (isFaq) {
     jsonLd.push(faqJsonLd(pg.faqs || []));
+    jsonLd.push(webPageLd(cfg, canonical, pg.seo_title || pg.title, "/resources/" + pg.slug + "/"));
   } else {
     jsonLd.push({
       "@context": "https://schema.org",
@@ -822,7 +855,8 @@ function resourcePage(cfg, res, pg) {
       "headline": pg.seo_title || pg.title,
       "description": pg.meta_description,
       "inLanguage": "en-GB",
-      "dateModified": "2026-12-28",
+      "datePublished": pageRecord(cfg._dates, "/resources/" + pg.slug + "/").published,
+      "dateModified": modifiedOf(cfg, "/resources/" + pg.slug + "/"),
       "mainEntityOfPage": canonical,
       "author": { "@type": "Organization", "name": "Expert Media" },
       "publisher": { "@type": "Organization", "name": "Expert Media" }
@@ -839,11 +873,11 @@ function resourcePage(cfg, res, pg) {
 isFaq ? renderFaqs(pg.faqs || [], true) : (pg.sections || []).map(renderSection).join("\n"),
 !isFaq && (pg.faqs || []).length ? '      <h2>Common questions</h2>\n      <div class="guide-qas">\n' + renderFaqs(pg.faqs, false) + '\n      </div>' : "",
 (pg.sources || []).length ? '      <h2>Sources</h2>\n      <ul class="guide-list">' + pg.sources.map((s) => '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + '</a></li>').join("") + '</ul>' : "",
-'      <p class="small">Guide last checked ' + esc(cfg.last_updated) + '. Details and prices can change, so please confirm directly with each provider.</p>',
+'      <p class="small">Guide updated ' + esc(ukModified(cfg, "/resources/" + pg.slug + "/")) + '. Details and prices can change, so please confirm directly with each provider.</p>',
 relatedGuides(res, pg.slug),
 '    </div>',
 '  </article>'].filter(Boolean).join("\n");
-  return layout(cfg, { title: pg.seo_title || pg.title, description: pg.meta_description, canonical, body, jsonLd });
+  return layout(cfg, { title: pg.seo_title || pg.title, description: pg.meta_description, canonical, body, jsonLd, modified: modifiedOf(cfg, "/resources/" + pg.slug + "/") });
 }
 
 function resourcesHubPage(cfg, res) {
@@ -871,10 +905,11 @@ function resourcesHubPage(cfg, res) {
 cards,
 '      </div>',
 localPagesLinks("Local and cost pages"),
+'      ' + pageUpdatedHtml(cfg, "/resources/"),
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'].join("\n");
-  return layout(cfg, { title: hub.seo_title || hub.title, description: hub.meta_description, canonical, body, jsonLd: [itemList, resourceBreadcrumb(cfg, [{ name: hub.nav_label || "Resources", path: "/resources/" }])] });
+  return layout(cfg, { title: hub.seo_title || hub.title, description: hub.meta_description, canonical, body, jsonLd: [itemList, resourceBreadcrumb(cfg, [{ name: hub.nav_label || "Resources", path: "/resources/" }]), webPageLd(cfg, canonical, hub.seo_title || hub.title, "/resources/")], modified: modifiedOf(cfg, "/resources/") });
 }
 // ---- end Resources section ----
 
@@ -895,6 +930,8 @@ function buildLlmsTxt(cfg, providers) {
     "- Agent card: " + cfg.base_url + "/.well-known/agent-card.json",
     "- Region: " + cfg.region_name + " (" + cfg.areas.join(", ") + ")",
     "- Last checked: " + cfg.last_updated,
+    "- Last updated: " + formatUkDate(cfg._dates.current_update),
+    "- Providers by area: " + cfg.areas.map((a) => a + ": " + cfg._facts.areaCounts[a]).join("; "),
     "- Contact: " + cfg.contact_email,
     "- Publisher: " + cfg.legal_footer,
     ""
@@ -1288,13 +1325,13 @@ tiers.length ? '          <ul class="tier-list">' + tiers.map((x) => "<li>" + es
   ].filter(Boolean).join("\n");
 }
 
-function otherPagesNav(currentSlug) {
+function otherPagesNav(currentSlug, providerCount) {
   return [
 '      <nav class="related-guides" aria-label="Other local and cost pages">',
 '        <h2>More local and cost pages</h2>',
 '        <ul>',
 AEO_PAGES.filter((x) => x.slug !== currentSlug).map((x) => '          <li><a href="/' + esc(x.slug) + '/">' + esc(x.title) + '</a></li>').join("\n"),
-'          <li><a href="/#providers">All 20 Yorkshire providers</a></li>',
+'          <li><a href="/#providers">All ' + providerCount + ' Yorkshire providers</a></li>',
 '        </ul>',
 '      </nav>'
   ].join("\n");
@@ -1345,10 +1382,11 @@ function cityPage(cfg, providers, pg) {
 local.length ? '      <div class="info-grid landing-grid">\n' + local.map(landingProviderCard).join("\n") + '\n      </div>' : '      <p>No provider in this directory is based in ' + esc(pg.city) + ' itself.</p>',
 '      <h2>Other providers that mention covering ' + esc(pg.city) + '</h2>',
 serving.length ? '      <div class="info-grid landing-grid">\n' + serving.map(landingProviderCard).join("\n") + '\n      </div>' : '      <p>No other provider in this directory currently mentions covering ' + esc(pg.city) + ' in its listing.</p>',
-'      <p class="small">Coverage can change, and collection may depend on distance, so please check directly with the provider. Other providers elsewhere in ' + esc(pg.area) + ' and across Yorkshire may also be able to help; see <a href="/#providers">all 20 Yorkshire providers</a>.</p>',
+'      <p class="small">Coverage can change, and collection may depend on distance, so please check directly with the provider. Other providers elsewhere in ' + esc(pg.area) + ' and across Yorkshire may also be able to help; see <a href="/#providers">all ' + providers.length + ' Yorkshire providers</a>.</p>',
+'      ' + pageUpdatedHtml(cfg, "/" + pg.slug + "/"),
 '      <h2>Prices and same-day options</h2>',
 '      <p>Where a provider publishes its prices, they are shown above and on its listing. Where prices are not published, the provider will give you a quote. Same-day availability and opening hours are shown only where the provider has published them; otherwise, please ask the provider directly. For typical costs across the region, see <a href="/how-much-does-individual-pet-cremation-cost-yorkshire/">how much dog or cat cremation costs in Yorkshire</a>. If you are arranging care after a loss, you may also find <a href="/resources/what-to-do-when-your-pet-dies-at-home/">what to do if your dog or cat dies at home</a> and <a href="/resources/how-and-when-pet-ashes-are-returned/">how and when a pet\'s ashes are returned</a> helpful.</p>',
-otherPagesNav(pg.slug),
+otherPagesNav(pg.slug, providers.length),
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'
@@ -1356,7 +1394,8 @@ otherPagesNav(pg.slug),
   return layout(cfg, {
     title: pg.title,
     description: "Pet cremation in " + pg.city + ": local providers based in or covering " + pg.city + ", with contact details, published prices where available and how to arrange directly.",
-    canonical, body, jsonLd: [itemList, breadcrumb]
+    canonical, body, jsonLd: [itemList, breadcrumb, webPageLd(cfg, canonical, pg.title, "/" + pg.slug + "/")],
+    modified: modifiedOf(cfg, "/" + pg.slug + "/"),
   });
 }
 
@@ -1402,7 +1441,8 @@ onRequest.length ? '      <h2>Providers whose prices are on request</h2>\n      
 '      ' + discountsParagraph(),
 g.sources_note ? '      <p class="small">' + esc(g.sources_note) + '</p>' : "",
 '      <p>Prices were checked on ' + esc(cfg.last_updated) + '. Please confirm the current price directly with the provider before making arrangements.</p>',
-otherPagesNav(pg.slug),
+'      ' + pageUpdatedHtml(cfg, "/" + pg.slug + "/"),
+otherPagesNav(pg.slug, providers.length),
 '      <p class="back"><a href="/">← Back to the directory</a></p>',
 '    </div>',
 '  </article>'
@@ -1410,7 +1450,8 @@ otherPagesNav(pg.slug),
   return layout(cfg, {
     title: pg.title,
     description: "How much dog or cat cremation costs in Yorkshire: typical individual prices for small pets, cats and dogs, published provider prices, and a note on discounts.",
-    canonical, body, jsonLd: [breadcrumb]
+    canonical, body, jsonLd: [breadcrumb, webPageLd(cfg, canonical, pg.title, "/" + pg.slug + "/")],
+    modified: modifiedOf(cfg, "/" + pg.slug + "/"),
   });
 }
 
@@ -1434,9 +1475,11 @@ function buildProvidersJson(cfg, providers) {
     region: cfg.region_name,
     areas: cfg.areas,
     last_checked: cfg.last_updated,
+    date_modified: cfg._dates.current_update,
     read_only: true,
     note: "Read-only listing of the providers in this directory. Cremations are arranged directly with each provider. Fields that are null have not been verified by the directory; please confirm them directly with the provider.",
     provider_count: providers.length,
+    area_counts: cfg._facts.areaCounts,
     providers: providers.map((p) => {
       const a = availOf(p);
       return {
@@ -1496,7 +1539,7 @@ function buildOpenApi(cfg) {
       schemas: {
         ProviderFeed: {
           type: "object",
-          required: ["name", "url", "read_only", "provider_count", "providers"],
+          required: ["name", "url", "read_only", "provider_count", "area_counts", "providers"],
           properties: {
             name: { type: "string" },
             description: { type: "string" },
@@ -1504,9 +1547,11 @@ function buildOpenApi(cfg) {
             region: { type: "string" },
             areas: { type: "array", items: { type: "string" } },
             last_checked: { type: "string" },
+            date_modified: { type: "string" },
             read_only: { type: "boolean", const: true },
             note: { type: "string" },
             provider_count: { type: "integer" },
+            area_counts: { type: "object", additionalProperties: { type: "integer" } },
             providers: { type: "array", items: { $ref: "#/components/schemas/Provider" } }
           }
         },
@@ -1575,19 +1620,26 @@ function buildAgentCard(cfg) {
 // ---- end AEO draft additions ----
 
 function buildRegion(configPath) {
-  const cfg = JSON.parse(fs.readFileSync(configPath, "utf8"));
-  const data = JSON.parse(fs.readFileSync(path.join(ROOT, cfg.data_file), "utf8"));
+  const rawCfg = JSON.parse(fs.readFileSync(configPath, "utf8"));
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, rawCfg.data_file), "utf8"));
   const credits = loadImageCredits();
-  cfg.region_name = cfg.region_name || data.region?.name || cfg.region_slug;
-  cfg.areas = cfg.areas || data.region?.areas || [];
+  rawCfg.region_name = rawCfg.region_name || data.region?.name || rawCfg.region_slug;
+  rawCfg.areas = rawCfg.areas || data.region?.areas || [];
   const seen = new Set();
-  const availability = loadAvailability(cfg);
+  const availability = loadAvailability(rawCfg);
   const providers = data.providers.map((p) => {
     const slug = p.slug || slugify(p.name);
     if (seen.has(slug)) throw new Error("Duplicate slug: " + slug);
     seen.add(slug);
     return { ...p, slug, _avail: availability[slug] || {} };
   });
+  const facts = computeFacts(providers, rawCfg.areas);
+  const cfg = applyFacts(rawCfg, facts);
+  cfg._facts = facts;
+  cfg._dates = loadPageDates(cfg);
+  if (cfg.last_updated !== formatUkDate(cfg._dates.listings_checked)) {
+    throw new Error("config last_updated must match listings_checked in the page dates file");
+  }
   fs.rmSync(OUT, { recursive: true, force: true });
   const imgCount = copyImages();
   write("index.html", indexPage(cfg, providers, credits));
@@ -1610,7 +1662,7 @@ function buildRegion(configPath) {
   write("robots.txt", buildRobotsTxt(cfg));
   write("llms.txt", buildLlmsTxt(cfg, providers));
   const urls = ["/", ...providers.map((p) => "/providers/" + p.slug + "/"), ...(cfg.memorials_page ? ["/" + cfg.memorials_page.slug + "/"] : []), "/privacy/", "/contact/", ...(resources ? ["/resources/", ...resources.pages.map((pg) => "/resources/" + pg.slug + "/")] : []), ...AEO_PAGES.map((pg) => "/" + pg.slug + "/")];
-  write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map((u) => "  <url><loc>" + cfg.base_url + u + "</loc></url>").join("\n") + "\n</urlset>\n");
+  write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.map((u) => "  <url><loc>" + cfg.base_url + u + "</loc><lastmod>" + modifiedOf(cfg, u) + "</lastmod></url>").join("\n") + "\n</urlset>\n");
   const workerSrc = fs.readFileSync(path.join(ROOT, "functions", "api", "subscribe.js"), "utf8")
     .replace("__DIRECTORY__", () => JSON.stringify(cfg.region_slug))
     .replace("__CONSENT_TEXT__", () => JSON.stringify(cfg.email_capture.consent));
@@ -1621,9 +1673,15 @@ function buildRegion(configPath) {
 }
 
 const args = process.argv.slice(2);
-const configs = args.length ? args : fs.readdirSync(path.join(ROOT, "config")).filter((f) => f.endsWith(".json")).map((f) => path.join("config", f));
+const skipChecks = args.includes("--skip-checks");
+const configArgs = args.filter((a) => a !== "--skip-checks");
+const configs = configArgs.length ? configArgs : fs.readdirSync(path.join(ROOT, "config")).filter((f) => f.endsWith(".json")).map((f) => path.join("config", f));
 if (configs.length !== 1) {
   console.error("Pass exactly one region config, e.g. node scripts/build.mjs config/yorkshire.json");
   process.exit(1);
 }
 buildRegion(path.resolve(ROOT, configs[0]));
+if (!skipChecks) {
+  const check = spawnSync(process.execPath, [path.join(ROOT, "scripts", "accuracy.mjs"), "check", configs[0]], { stdio: "inherit" });
+  if (check.status) process.exit(check.status || 1);
+}

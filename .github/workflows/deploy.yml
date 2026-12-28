@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  pull_request:
   workflow_dispatch:
 
 jobs:
@@ -18,13 +19,15 @@ jobs:
         with:
           node-version: 22
 
-      - name: Build site
+      - name: Build site and check accuracy
         run: node scripts/build.mjs
 
       - name: Copy Pages worker into the site output
+        if: github.event_name != 'pull_request'
         run: cp _worker.js site/_worker.js
 
       - name: Deploy to Cloudflare Pages
+        if: github.event_name != 'pull_request'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
