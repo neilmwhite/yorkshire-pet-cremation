@@ -1,0 +1,186 @@
+{
+  "generated_from": "data/yorkshire-page-dates.json",
+  "current_update": "2026-12-28",
+  "pages": {
+    "/": {
+      "hash": "82c7b5fb447096cab6a4a0a86eb19cf1e017f34204743b0cebba4ef569d6e570",
+      "modified": "2026-12-28"
+    },
+    "/providers/harrogate-pet-crematorium/": {
+      "hash": "3f80582fa2176bfefa69f76336925547773ea0d5a36509cde404ea01473780f5",
+      "modified": "2026-12-28"
+    },
+    "/providers/york-pet-crematorium/": {
+      "hash": "03d1c541a2f2db10fa17f396b42ed387939a08cfab8152f026d35d9225ce8c6c",
+      "modified": "2026-12-28"
+    },
+    "/providers/infinity-pet-crematorium/": {
+      "hash": "e30e264a1faa2133cae57e042eea24a38bbe7b4a8b4ff389921e4e58be929cea",
+      "modified": "2026-12-28"
+    },
+    "/providers/high-trees-pet-cremation/": {
+      "hash": "4dccfc2db94d09e24b4187b0a68ef4b8df6cae5bf652192a0d0d9c5ec0690ce4",
+      "modified": "2026-12-28"
+    },
+    "/providers/roseberry-pet-crematorium/": {
+      "hash": "c4b1ded4935bfd54aae902296b3a37199f8b13c88a302f4dd81db49582776226",
+      "modified": "2026-12-28"
+    },
+    "/providers/hull-pet-cremations/": {
+      "hash": "89f46fb864299c3b09090424165a8789715555c2bb88657718fdd97f254f8564",
+      "modified": "2026-12-28"
+    },
+    "/providers/halsham-pet-crematorium/": {
+      "hash": "b3cc6d8dd2ca33bbe8772b3d70c70f83249bcf0c0046e31c94fb915da5ff6596",
+      "modified": "2026-12-28"
+    },
+    "/providers/chapel-moor-pet-cremation-service/": {
+      "hash": "0bb62478617416987cc656f0752389edb03f608e949ab628a752f23e6a478a3b",
+      "modified": "2026-12-28"
+    },
+    "/providers/cpc-sheffield/": {
+      "hash": "8997922d325fcabb04ec5d61249e597ee078b57af41a9ddd30b50f6e3cd4d248",
+      "modified": "2026-12-28"
+    },
+    "/providers/doncaster-pet-crematorium/": {
+      "hash": "23dfd221765d9f9402d5fd328de3c195ea8e6ae17223250aab37690234c5edd1",
+      "modified": "2026-12-28"
+    },
+    "/providers/all-pets-at-peace/": {
+      "hash": "39a8906444f1e34ce45ccc0eb16a21efc5d6791553f559009017a991d75a8f13",
+      "modified": "2026-12-28"
+    },
+    "/providers/wjw-pet-cremation-services/": {
+      "hash": "966d9f06bb0259c0be9dcc7f195e80d45f22af85639946d4662dbb4d4eba2605",
+      "modified": "2026-12-28"
+    },
+    "/providers/pet-crem-ltd/": {
+      "hash": "aa981594f27fe1714bbc2b3909b0b604eab8eec37d14fbf8ac84df8db883d1e4",
+      "modified": "2026-12-28"
+    },
+    "/providers/cannon-hall-pet-crematorium/": {
+      "hash": "8f18a19e82e2b57a3e2231585d68f76cd280814946e68a21ea3a584dd205c40c",
+      "modified": "2026-12-28"
+    },
+    "/providers/yorkshire-pet-crematorium/": {
+      "hash": "edce78d48a257e1ee017b2689a42f9005b51db962f31ea00a903c577048e5cab",
+      "modified": "2026-12-28"
+    },
+    "/providers/pets-at-rest/": {
+      "hash": "871fb1f03334049c9b2ccda2dbfe41ef20b2b30a1bb51864e1c6d87559ca3b4b",
+      "modified": "2026-12-28"
+    },
+    "/providers/wharfedale-pet-cremations/": {
+      "hash": "5d11cad38515f2df8c99bf99818ed3c96319aec136549446f53ce406473fdfe8",
+      "modified": "2026-12-28"
+    },
+    "/providers/halifax-pet-cremation-service/": {
+      "hash": "a049d42818fcb09e74e30b448e9d222bd4316658215f131bfd05520bf2cbfb0d",
+      "modified": "2026-12-28"
+    },
+    "/providers/the-wild-wood/": {
+      "hash": "c3934fb84c50afd47888bdc103e7247fb1095bb855a660271c8b0cb6d93d2f58",
+      "modified": "2026-12-28"
+    },
+    "/providers/yorkshire-equine-and-pet-crematorium/": {
+      "hash": "f5e8a2c29f499e72c6e32e9a2ec5ae4ef64ced97eed6422580d5ff797d0fcd58",
+      "modified": "2026-12-28"
+    },
+    "/most-popular-pet-urns/": {
+      "hash": "4a802eb9fe4bd2b080d85c324e13f1b53f45cd7bd92dbe7fc0a1329c3fdcc551",
+      "modified": "2026-12-28"
+    },
+    "/privacy/": {
+      "hash": "7b1849e3ca563b8e384044325963076703aa93212f8a03237283ba50e3666aab",
+      "modified": "2026-12-18"
+    },
+    "/contact/": {
+      "hash": "0158ea80bd26ebade6b6464fb85aa9b0747c438c84d8df1a6c8ff794c6b0a77f",
+      "modified": "2026-12-18"
+    },
+    "/resources/": {
+      "hash": "fa721242274063d28a8c061ff471b78761394ca5096613141fdcb8fbce12cd84",
+      "modified": "2026-12-28"
+    },
+    "/resources/what-to-do-when-your-pet-dies-at-home/": {
+      "hash": "b20e21f79a556f134f6f67725cb8cd257de8acb1d85a6d387d421c912799cb9d",
+      "modified": "2026-12-28"
+    },
+    "/resources/saying-goodbye-to-your-pet/": {
+      "hash": "adfdda9ae1be200ee7a384f6f8844b944fd48a8f170e92cb3501a76558a6235d",
+      "modified": "2026-12-28"
+    },
+    "/resources/vet-arranged-vs-booking-direct-pet-cremation/": {
+      "hash": "11a4bf2dbef3bda52e9121edadb0d399a0e285e57ac2697c5d1c4244e45b903a",
+      "modified": "2026-12-28"
+    },
+    "/resources/low-cost-help-pet-cremation/": {
+      "hash": "7b4a88200a4ae662c224ae0f861208f481be93719c2c130f85142177378e5191",
+      "modified": "2026-12-28"
+    },
+    "/resources/how-to-know-pet-ashes-are-yours/": {
+      "hash": "eb4e56babf014bbaab7c949eab14f17ea53a61612cbe6521b59d260a7b564717",
+      "modified": "2026-12-28"
+    },
+    "/resources/how-and-when-pet-ashes-are-returned/": {
+      "hash": "ea7a98e884476cc72fa0a4608a031bd00832f1a9c88c9b8946e155b1b44693ba",
+      "modified": "2026-12-28"
+    },
+    "/resources/burying-pet-rented-council-property-scattering-ashes/": {
+      "hash": "796c9f0972af22067603ce9404c321c64a7175e696ef216ffc2465f40e211086",
+      "modified": "2026-12-28"
+    },
+    "/individual-pet-cremation-leeds/": {
+      "hash": "e22f5ce369e3e1111e1a54e586fb8d5e653bc804280785488bc1298079b0f1f6",
+      "modified": "2026-12-28"
+    },
+    "/individual-pet-cremation-sheffield/": {
+      "hash": "c94faaa2f786435dea71c581faa8047f3364f0e77793ee10e024e4e37b236647",
+      "modified": "2026-12-28"
+    },
+    "/individual-pet-cremation-york/": {
+      "hash": "cbfaaec57b7db9a651b918ab946570039bac48a5348e40f5b03c8026d22968b7",
+      "modified": "2026-12-28"
+    },
+    "/individual-pet-cremation-hull/": {
+      "hash": "a15254f3444c5be2dae2c7b50ae5258489f599f6524878693e41ca0be8afb4e9",
+      "modified": "2026-12-28"
+    },
+    "/individual-pet-cremation-doncaster/": {
+      "hash": "ef79d939bad285727c2701e08384d8d4d2fe81c5f9e01233de47aaba1238238f",
+      "modified": "2026-12-28"
+    },
+    "/how-much-does-individual-pet-cremation-cost-yorkshire/": {
+      "hash": "74bdd217760fce4587a47238a2eed23d6caa996ad7965f166c7abef928fc6afe",
+      "modified": "2026-12-28"
+    },
+    "/404.html": {
+      "hash": "c57c85eb3c7321a1e0dd5b74434466248219c5f433807964aab065990ea3a154",
+      "modified": "2026-12-18"
+    },
+    "/llms.txt": {
+      "hash": "026e5499f1c5555759461877755ba4eb99acc23f8728f39bc09da6bfb7d94015",
+      "modified": "2026-12-28"
+    },
+    "/providers.json": {
+      "hash": "ff234dbeb125daa944e67398a260f6af2bf73623ada50a960861cf13ceef68cb",
+      "modified": "2026-12-28"
+    },
+    "/sitemap.xml": {
+      "hash": "8c8475696b615607c65ef0130ebceeee98ab1bb032f8dba031a96c121269f6c2",
+      "modified": "2026-12-28"
+    },
+    "/openapi.json": {
+      "hash": "6030293f36483b2cf791732b899a5b3858aaad7e6b0f405098b331905be7cb5f",
+      "modified": "2026-12-28"
+    },
+    "/.well-known/agent-card.json": {
+      "hash": "70c8ada3da299c88dfb8c3cb4269c438c62174ba0766038ebf1319ba998ff972",
+      "modified": "2026-12-28"
+    },
+    "/robots.txt": {
+      "hash": "b6cab92f45be1fa8d33064092f5ce2de51daace911b81f8b8216e779baedbf2c",
+      "modified": "2026-12-28"
+    }
+  }
+}

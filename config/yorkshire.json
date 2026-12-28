@@ -15,7 +15,7 @@
     "West Yorkshire"
   ],
   "seo_title": "Pet cremation in Yorkshire: providers and prices",
-  "meta_description": "Find pet cremation in Yorkshire: 20 providers across North, East, South and West Yorkshire, with contact details and published prices where available.",
+  "meta_description": "Find pet cremation in Yorkshire: {provider_count} providers across North, East, South and West Yorkshire, with contact details and published prices where available.",
   "hero_title": "Pet cremation in Yorkshire",
   "hero_text": "Losing a pet is a deeply sad time. This directory brings together pet cremation providers across Yorkshire in one place, so you can compare services, find contact details and make the arrangements that feel right for you and your companion.",
   "email_capture": {
@@ -26,13 +26,13 @@
     "button": "Sign me up"
   },
   "trust_strip": [
-    "20 verified Yorkshire providers",
+    "{provider_count} verified Yorkshire providers",
     "Direct contact — no referral fees",
-    "Published prices checked across 9 providers"
+    "Published prices checked across {tiered_price_count} providers"
   ],
   "pricing_guide": {
     "heading": "Typical pet cremation costs in Yorkshire",
-    "intro": "The prices below are a guide, based on published prices from 9 Yorkshire providers that publish their current individual cremation fees online (council and private crematoria checked 18 December 2026). They are not guaranteed quotes, and final costs depend on your pet's weight, collection mileage, out-of-hours visits, and whether you choose a scatter tube or a wooden urn.",
+    "intro": "The prices below are a guide, based on published prices from {tiered_price_count} Yorkshire providers that publish their current individual cremation fees online (council and private crematoria checked 18 December 2026). They are not guaranteed quotes, and final costs depend on your pet's weight, collection mileage, out-of-hours visits, and whether you choose a scatter tube or a wooden urn.",
     "tiers": [
       {
         "title": "Small pets",
@@ -145,7 +145,7 @@
   },
   "towns_covered": {
     "heading": "Yorkshire towns & areas covered",
-    "intro": "Our 20 listed crematoria are based across all four ridings and serve families and veterinary practices throughout Yorkshire:",
+    "intro": "Our {provider_count} listed crematoria are based across all four ridings and serve families and veterinary practices throughout Yorkshire:",
     "areas": [
       {
         "name": "North Yorkshire",
