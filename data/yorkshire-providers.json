@@ -25,6 +25,8 @@
   "providers": [
     {
       "name": "Harrogate Pet Crematorium (North Yorkshire Council)",
+      "seo_title": "Harrogate Pet Crematorium: prices and contact",
+      "meta_description": "Harrogate Pet Crematorium: individual cremation from £84 for a small animal, £103 for a cat and £143 for a small dog. North Yorkshire Council, appointment only.",
       "town": "Harrogate",
       "area": "North Yorkshire",
       "postcode": "",
@@ -59,6 +61,8 @@
     },
     {
       "name": "York Pet Crematorium (Pet Cremation Services)",
+      "seo_title": "York Pet Crematorium: details and contact",
+      "meta_description": "York Pet Crematorium at Church Fenton, between Tadcaster and Selby: individual and communal cremation, a farewell room, and contact details. Prices on request.",
       "town": "Church Fenton",
       "area": "North Yorkshire",
       "postcode": "LS24 9QZ",
@@ -82,6 +86,8 @@
     },
     {
       "name": "Infinity Pet Crematorium",
+      "seo_title": "Infinity Pet Crematorium, Pickering: prices",
+      "meta_description": "Infinity Pet Crematorium near Pickering: individual cremation from £95 for a small pet and from £155 for a cat. Collection, farewell room and contact details.",
       "town": "Thornton-le-Dale, Pickering",
       "area": "North Yorkshire",
       "postcode": "YO18 7QX",
@@ -114,6 +120,8 @@
     },
     {
       "name": "High Trees Pet Cremation",
+      "seo_title": "High Trees Pet Cremation, Selby: contact",
+      "meta_description": "High Trees Pet Cremation at Gateforth, Selby: individual cremations by appointment, home or vet collection, and contact details. Prices by quotation.",
       "town": "Gateforth, Selby",
       "area": "North Yorkshire",
       "postcode": "YO8 9LJ",
@@ -136,6 +144,8 @@
     },
     {
       "name": "Roseberry Pet Crematorium",
+      "seo_title": "Roseberry Pet Crematorium, Stokesley: details",
+      "meta_description": "Roseberry Pet Crematorium in Stokesley: individual cremation, home or vet collection, a farewell room, and contact details for Teesside and North Yorkshire.",
       "town": "Stokesley",
       "area": "North Yorkshire",
       "postcode": "TS9 7AE",
@@ -160,6 +170,8 @@
     },
     {
       "name": "Hull Pet Cremations (Hull City Council)",
+      "seo_title": "Hull Pet Cremations: prices and contact",
+      "meta_description": "Hull Pet Cremations: individual cremation from £65 for a small pet, £100 for a cat and £125 for a small dog. Hull City Council, appointment only.",
       "town": "Cottingham, Hull",
       "area": "East Yorkshire",
       "postcode": "",
@@ -193,6 +205,8 @@
     },
     {
       "name": "Halsham Pet Crematorium",
+      "seo_title": "Halsham Pet Crematorium, Hull: prices",
+      "meta_description": "Halsham Pet Crematorium near Hull: individual cremation from £85 for a tiny companion, £165 for a cat and £185 for a small dog. Contact details included.",
       "town": "Halsham, Hull",
       "area": "East Yorkshire",
       "postcode": "HU12 0DD",
@@ -226,6 +240,8 @@
     },
     {
       "name": "Chapel Moor Pet Cremation Service",
+      "seo_title": "Chapel Moor Pet Cremation: prices and contact",
+      "meta_description": "Chapel Moor Pet Cremation Service in Brandesburton: individual cremation from £100 for guinea pigs, hamsters and birds. Collection for Hull and the East Riding.",
       "town": "Brandesburton",
       "area": "East Yorkshire",
       "postcode": "YO25 8EP",
@@ -250,6 +266,8 @@
     },
     {
       "name": "CPC Sheffield (CPC Cares)",
+      "seo_title": "CPC Sheffield (CPC Cares): pet cremation prices",
+      "meta_description": "CPC Sheffield (CPC Cares): individual pet cremation from £175 for small pets and £210 for a cat, communal from £40. Same-day service and contact details.",
       "town": "Hollow Meadows, Sheffield",
       "area": "South Yorkshire",
       "postcode": "S6 6GL",
@@ -285,6 +303,8 @@
     },
     {
       "name": "Doncaster Pet Crematorium (Pet Cremation Services)",
+      "seo_title": "Doncaster Pet Crematorium: details and contact",
+      "meta_description": "Doncaster Pet Crematorium at Adwick-le-Street: individual and communal cremation, a farewell room, and contact details. Prices on request.",
       "town": "Adwick-le-Street, Doncaster",
       "area": "South Yorkshire",
       "postcode": "DN6 7BD",
@@ -308,6 +328,8 @@
     },
     {
       "name": "All Pets at Peace",
+      "seo_title": "All Pets at Peace, Doncaster: prices",
+      "meta_description": "All Pets at Peace near Doncaster: individual cremation from £90 for a tiny companion, a farewell room, same-day ashes and contact details. APPCC member.",
       "town": "Epworth, Doncaster",
       "area": "South Yorkshire",
       "postcode": "DN9 1EA",
@@ -332,6 +354,8 @@
     },
     {
       "name": "WJW Pet Cremation Services",
+      "seo_title": "WJW Pet Cremation, Rotherham: contact",
+      "meta_description": "WJW Pet Cremation Services in Bramley, Rotherham: individual cremation by appointment, covering Rotherham, Sheffield, Barnsley and Doncaster. Prices on request.",
       "town": "Bramley, Rotherham",
       "area": "South Yorkshire",
       "postcode": "S65 4LY",
@@ -353,6 +377,8 @@
     },
     {
       "name": "Pet-Crem Ltd",
+      "seo_title": "Pet-Crem Ltd, Rotherham: prices and contact",
+      "meta_description": "Pet-Crem Ltd in Maltby, serving Rotherham and Doncaster: individual cremation from £50 for small pets and £160 for a cat, with home collection and return.",
       "town": "Maltby, Rotherham",
       "area": "South Yorkshire",
       "postcode": "",
@@ -388,6 +414,8 @@
     },
     {
       "name": "Cannon Hall Pet Crematorium (Barnsley Council)",
+      "seo_title": "Cannon Hall Pet Crematorium, Barnsley: prices",
+      "meta_description": "Cannon Hall Pet Crematorium, Barnsley: individual cremation from £82 for a small pet, £132 for a cat and £172 for a small dog. Barnsley Council service.",
       "town": "Cawthorne, Barnsley",
       "area": "South Yorkshire",
       "postcode": "",
@@ -423,6 +451,8 @@
     },
     {
       "name": "Yorkshire Pet Crematorium",
+      "seo_title": "Yorkshire Pet Crematorium, Leeds: prices",
+      "meta_description": "Yorkshire Pet Crematorium in Leeds: individual cremation only, from £120 for a small pet, £150 for a cat and £180 for a small dog. Contact details included.",
       "town": "Farnley, Leeds",
       "area": "West Yorkshire",
       "postcode": "LS12 5EW",
@@ -454,6 +484,8 @@
     },
     {
       "name": "Pets at Rest",
+      "seo_title": "Pets at Rest Thornton: pet cremation details",
+      "meta_description": "Pets at Rest in Thornton, Bradford: individual and group cremation, home or vet collection, a farewell room, and contact details.",
       "town": "Thornton, Bradford",
       "area": "West Yorkshire",
       "postcode": "BD13 3RR",
@@ -478,6 +510,8 @@
     },
     {
       "name": "Wharfedale Pet Cremations",
+      "seo_title": "Wharfedale Pet Cremations, Otley: prices",
+      "meta_description": "Wharfedale Pet Cremations near Otley: individual cremation from £140 for a small animal, from £210 for a cat and from £230 for a small dog.",
       "town": "Stainburn, Otley",
       "area": "West Yorkshire",
       "postcode": "LS21 2LR",
@@ -509,6 +543,8 @@
     },
     {
       "name": "Halifax Pet Cremation Service",
+      "seo_title": "Halifax Pet Cremation Service: contact",
+      "meta_description": "Halifax Pet Cremation Service in Sowerby Bridge: individual cremation only, free local collection, available 24/7, and contact details. Prices on request.",
       "town": "Sowerby Bridge",
       "area": "West Yorkshire",
       "postcode": "HX6 3NB",
@@ -531,6 +567,8 @@
     },
     {
       "name": "The Wild Wood",
+      "seo_title": "The Wild Wood, Wakefield: pet cremation",
+      "meta_description": "The Wild Wood pet cremation at Nostell, Wakefield: individual cremation, home or vet collection within 10 miles, and contact details. Quote on request.",
       "town": "Nostell, Wakefield",
       "area": "West Yorkshire",
       "postcode": "WF4 1QR",
@@ -555,6 +593,8 @@
     },
     {
       "name": "Yorkshire Equine & Pet Crematorium",
+      "seo_title": "Yorkshire Equine and Pet Crematorium: contact",
+      "meta_description": "Yorkshire Equine and Pet Crematorium near Huddersfield: pet and horse cremation, collection, a farewell room, and contact details. Prices on request.",
       "town": "Shelley, Huddersfield",
       "area": "West Yorkshire",
       "postcode": "HD8 8LT",
